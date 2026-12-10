@@ -1,6 +1,6 @@
 # VolleyScan
 
-Portal de documentación del proyecto.
+Portal de documentación del proyecto bajo enfoque **Docs-as-Code**.
 
-- **[Manual Técnico](technical/01-introduccion/proposito.md)**: arquitectura, datos, despliegue, APIs y mantenimiento.
-- **[Manual de Usuario](user-manual/01-primeros-pasos/bienvenida-y-requisitos.md)**: guías paso a paso para usar la plataforma.
+- **[Manual Técnico](technical/index.md)**: arquitectura, modelo de datos, despliegue, APIs, seguridad, ADRs y trazabilidad.
+- **[Manual de Usuario](user-manual/index.md)**: guías paso a paso para atletas, entrenadores y administradores.

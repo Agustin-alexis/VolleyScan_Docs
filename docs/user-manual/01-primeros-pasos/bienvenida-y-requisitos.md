@@ -22,7 +22,7 @@ Para utilizar todas las funciones —incluido el análisis biomecánico en tiemp
 - **Mozilla Firefox**
 
 > [!NOTE]
-> El navegador debe tener soporte activo para **WebRTC / acceso a cámara** y JavaScript habilitado.
+> El navegador debe permitir el **acceso a la cámara** y tener JavaScript habilitado.
 
 ### Dispositivo móvil (app Android)
 - Teléfono o tableta **Android** con cámara trasera o frontal funcional.

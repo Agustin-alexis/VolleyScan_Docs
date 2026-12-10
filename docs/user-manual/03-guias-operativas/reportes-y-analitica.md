@@ -32,3 +32,5 @@ En la sección **Reportes** (web y móvil) puedes armar informes listos para com
 
 ### Comparación entre deportistas
 Dentro del módulo de **Reportes**, la pestaña **Comparar** te permite seleccionar varios deportistas vinculados para contrastar lado a lado su evolución técnica, consistencia y cumplimiento de rutinas en el mismo periodo.
+
+![Módulo de reportes y analítica mostrando filtros por periodo, vista previa, comparación de deportistas y botones de exportación en PDF, CSV y JSON](../../assets/img/user-manual/reportes-y-analitica.png)

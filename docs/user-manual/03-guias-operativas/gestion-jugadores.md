@@ -52,3 +52,5 @@ Cuando un atleta completa todos los ejercicios de una rutina, recibirás un avis
 ## 5. Horario, asistencia y partidos
 - **Horario:** Programa entrenamientos, partidos, evaluaciones o reuniones para un equipo o deportistas específicos, y registra la **asistencia** (`presente`, `tarde`, `ausente`, `justificado`) con observaciones.
 - **Partidos:** Registra encuentros, gestiona la plantilla convocada y lleva el seguimiento de resultados.
+
+![Panel de entrenador mostrando la lista de deportistas vinculados, gestión de equipos y formulario de asignación de rutinas](../../assets/img/user-manual/gestion-jugadores.png)

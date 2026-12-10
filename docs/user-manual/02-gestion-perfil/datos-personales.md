@@ -36,8 +36,15 @@ Para proteger tu cuenta si iniciaste sesión en otros equipos o teléfonos:
    - **Cerrar una sesión específica** si no reconoces un dispositivo o ya no lo utilizas.
    - **Cerrar todas las demás sesiones** para mantener activa únicamente la sesión que estás usando en ese momento.
 
+> [!WARNING]
+> Al seleccionar **Cerrar todas las demás sesiones**, se desconectarán inmediatamente los demás equipos o teléfonos donde tu cuenta esté abierta.
+
 ---
 
 ## Preferencias y desactivación de cuenta
 - En **Configuración** también puedes ajustar preferencias como el **tema visual**, **idioma**, **unidades de medida**, notificaciones y visibilidad de tus análisis.
-- Si deseas dejar de usar la plataforma, en **Perfil** dispones de la opción para **desactivar tu cuenta**. Al confirmarla, la cuenta quedará inactiva y ya no podrá iniciar sesión.
+
+> [!WARNING]
+> La acción de **desactivar tu cuenta** desde **Perfil** inhabilita el acceso inmediatamente: tu cuenta quedará inactiva y no podrás volver a iniciar sesión con ella.
+
+![Pantalla de perfil y seguridad con edición de datos personales, foto de perfil, cambio de contraseña y gestión de sesiones activas](../../assets/img/user-manual/datos-personales.png)

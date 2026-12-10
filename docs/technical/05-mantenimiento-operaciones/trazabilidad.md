@@ -1,6 +1,22 @@
 # Trazabilidad de cambios
 
-Registro de los commits más relevantes observados en los repositorios del proyecto (`Backend_VolleyScan`, `VolleyScan_Next`, `volleyscan_flutter` y `VolleyScan_Docs`):
+## Matriz de Trazabilidad de Cambios (ISO/IEC/IEEE 14764)
+
+Vinculación entre las entregas recientes de producción, los componentes técnicos afectados, el tipo de mantenimiento según **ISO/IEC/IEEE 14764** y los documentos actualizados en `VolleyScan_Docs`:
+
+| Entrega / Hito | Fecha | Tipo de mantenimiento (ISO 14764) | Componentes / Repositorios afectados | Documentos actualizados |
+|---|---|---|---|---|
+| **Despliegue en producción sin Docker** (Render, Vercel y Aiven MySQL) | `2026-12-10` | Adaptativo | `Backend_VolleyScan` (`volleyscan-backend`), `VolleyScan_Next` (`volley-scan-next`, `volleyscan-fastapi`), `chat_bot` (`volleyscan-chat-ia`), MySQL Aiven | `despliegue-produccion.md`, `instalacion-local.md`, `diagrama-componentes.md`, `mkdocs.yml` |
+| **Integración del microservicio Chat IA** (`volleyscan-chat-ia` con Gemini) | `2026-12-10` | Adaptativo | `chat_bot/VolleyIA/ia-fastapi`, `VolleyScan_Next/volleyscan`, `volleyscan_flutter` | `proposito.md`, `diagrama-componentes.md`, `instalacion-local.md`, `variables-entorno.md`, `despliegue-produccion.md`, `glosario.md` |
+| **Desactivación de Google OAuth y retiro de menciones de Firebase** | `2026-12-10` | Preventivo / Perfectivo | `VolleyScan_Next/volleyscan`, `volleyscan_flutter`, `Backend_VolleyScan` (nota de endpoint deshabilitado) | `diagrama-componentes.md`, `variables-entorno.md`, `despliegue-produccion.md`, `requisitos-previos.md`, `autenticacion-seguridad.md`, `endpoints.md` |
+| **Limpieza de scripts de prueba y seguridad de ejecución local** | `2026-12-10` | Preventivo | `Backend_VolleyScan/scripts/pruebas_api/` (eliminación de scripts con credenciales y `package.json` residual; protección `PERMITIR_REMOTO`) | `scripts/pruebas_api/README.md`, `trazabilidad.md` |
+| **Auditoría y cierre documental Docs-as-Code** (Manual Técnico, ADRs y Manual de Usuario completo) | `2026-12-10` | Perfectivo | `VolleyScan_Docs` (GitHub Pages vía `.github/workflows/deploy-docs.yml`) | `technical/index.md`, `user-manual/index.md`, 11 páginas de `user-manual/`, `autenticacion-seguridad.md`, `endpoints.md`, `logs-monitoreo.md`, `patron-diseno.md`, `adr/0001`, `adr/0002`, `mkdocs.yml`, `PENDIENTES.md` |
+
+---
+
+## Histórico de commits relevantes en los repositorios
+
+Registro de commits observados durante el desarrollo de los repositorios (`Backend_VolleyScan`, `VolleyScan_Next`, `volleyscan_flutter` y `VolleyScan_Docs`):
 
 | Commit | Componente modificado | Tipo de mantenimiento | Fecha |
 |---|---|---|---|

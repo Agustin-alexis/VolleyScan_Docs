@@ -31,5 +31,7 @@ Las cuentas de **entrenador** requieren validación previa del administrador par
 2. Completa el formulario con tu **nombre**, **apellido**, **correo electrónico** y, de forma opcional, tu **club** y un **mensaje** de presentación.
 3. Envía la solicitud. Un administrador la revisará y, una vez aprobada, podrás iniciar sesión con tu cuenta de entrenador.
 
-> [!TIP]
-> Si recibiste un enlace de invitación a un equipo por correo electrónico, ábrelo e inicia sesión (o regístrate como atleta) usando el mismo correo al que llegó la invitación para aceptarla automáticamente.
+> [!NOTE]
+> Si recibiste un enlace de invitación a un equipo por correo electrónico, ábrelo e inicia sesión (o regístrate como atleta) usando exactamente el mismo correo al que llegó la invitación para aceptarla automáticamente.
+
+![Pantalla de inicio de sesión de VolleyScan con campos de correo electrónico, contraseña y enlaces de registro y recuperación](../../assets/img/user-manual/inicio-sesion.png)

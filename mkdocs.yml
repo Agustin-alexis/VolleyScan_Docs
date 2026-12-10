@@ -23,6 +23,7 @@ markdown_extensions:
 nav:
   - Inicio: index.md
   - Manual Técnico:
+      - Introducción al Manual Técnico: technical/index.md
       - Propósito: technical/01-introduccion/proposito.md
       - Glosario: technical/01-introduccion/glosario.md
       - Patrón de diseño: technical/02-arquitectura/patron-diseno.md
@@ -41,6 +42,7 @@ nav:
           - ADR 0001 - Base de datos: technical/05-mantenimiento-operaciones/adr/0001-base-de-datos.md
           - ADR 0002 - Historial de IA en Django + MySQL: technical/05-mantenimiento-operaciones/adr/0002-historial-ia-django-mysql.md
   - Manual de Usuario:
+      - Introducción al Manual de Usuario: user-manual/index.md
       - Control de cambios: user-manual/control-de-cambios.md
       - Primeros pasos:
           - Bienvenida y requisitos: user-manual/01-primeros-pasos/bienvenida-y-requisitos.md

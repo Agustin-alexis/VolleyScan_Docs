@@ -10,6 +10,8 @@ Sí. Tu correo y contraseña funcionan exactamente igual en [`https://volley-sca
 ## ¿Qué es el Chat IA de voleibol y quién puede usarlo?
 Es un asistente inteligente especializado en entrenamiento de voleibol disponible en el **Panel de Entrenador** (tanto en la web como en la app móvil). Permite hacer consultas sobre planificación, ejercicios, preparación física, táctica y seguimiento, tomando en cuenta el contexto de tus equipos y deportistas vinculados.
 
+![Interfaz del Chat IA de voleibol en el panel de entrenador con consulta táctica y respuesta personalizada](../../assets/img/user-manual/chat-ia-entrenador.png)
+
 ## ¿Por qué VolleyScan me pide permiso para usar la cámara?
 El permiso de cámara se utiliza exclusivamente durante las sesiones de **Análisis** para detectar tu postura corporal y evaluar tus gestos técnicos en tiempo real. Si no otorgas este permiso, podrás seguir usando el resto de la plataforma (rutinas, historial, progreso, horario), pero no podrás grabar ni analizar nuevas sesiones con cámara.
 

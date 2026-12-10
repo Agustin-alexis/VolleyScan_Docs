@@ -18,3 +18,5 @@ Una vez confirmado el cambio, vuelve a la pantalla de **Iniciar sesión** e ingr
 
 > [!NOTE]
 > Por seguridad, el enlace de recuperación tiene una vigencia limitada y solo puede utilizarse una vez. Si venció o aparece como inválido, solicita un nuevo enlace desde **¿Olvidaste tu contraseña?**.
+
+![Flujo de recuperación y restablecimiento de contraseña mostrando el campo de correo y el formulario de nueva contraseña](../../assets/img/user-manual/recuperacion-clave.png)

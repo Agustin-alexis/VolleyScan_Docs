@@ -31,3 +31,8 @@ Para obtener mediciones precisas:
    - **Errores detectados y recomendaciones** con ejercicios sugeridos para corregir cada aspecto.
    - **Replay 3D** (cuando la sesión cuenta con telemetría 3D guardada) para reproducir visualmente tu movimiento paso a paso.
    - **Revisión del entrenador:** Si estás vinculado a un entrenador, podrá revisar tu sesión y dejarla marcada como revisada.
+
+> [!NOTE]
+> Pulsa siempre **Finalizar sesión** al terminar tus repeticiones para asegurar que los resultados queden guardados en tu **Historial**.
+
+![Vista de análisis biomecánico en tiempo real mostrando el encuadre de cámara, selector de gesto técnico, controles de inicio/fin y resumen en historial](../../assets/img/user-manual/analisis-video.png)
