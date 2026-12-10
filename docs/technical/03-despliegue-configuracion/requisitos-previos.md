@@ -32,11 +32,28 @@
 | react-dom | `19.2.4` | Renderizado DOM |
 | chart.js | `^4.5.1` | Gráficos |
 | @react-oauth/google | `^0.13.5` | OAuth de Google |
-| @mediapipe/tasks-vision | `^1.0.1` | Dependencia instalada en `package.json` |
+| @mediapipe/tasks-vision | `^1.0.1` | Detección de pose (33 landmarks) en el navegador |
 | react-icons | `^5.7.0` | Iconos |
 | tailwindcss | `^4` | Estilos (devDependency) |
 | eslint | `^9` | Linter (devDependency) |
 | eslint-config-next | `16.2.6` | Configuración ESLint (devDependency) |
+
+## Microservicio Biomecánico (`VolleyScan_Next/backend`)
+| Herramienta / Paquete | Versión | Notas |
+|---|---|---|
+| Python | `3.11` (`3.11.9`) | Runtime (`VolleyScan_Next/requirements.txt`) |
+| fastapi | `>=0.100.0` | Framework API REST y WebSocket (`:8001`) |
+| uvicorn | `>=0.22.0` | Servidor ASGI |
+| websockets | `>=11.0` | Soporte WebSocket |
+| numpy | `>=1.24.0` | Cálculo numérico y cinemático |
+| opencv-python | `>=4.8.0` | Procesamiento de frames / replay |
+| mediapipe | `>=0.10.0` | Estructuras y utilidades de pose |
+| pydantic | `>=2.0.0` | Validación de esquemas |
+| supabase | `>=2.0.0` | Cliente opcional en `db/database.py` (no usado por `api/router.py`) |
+| python-dotenv | `>=1.0.0` | Carga de variables de entorno |
+| scikit-learn | `>=1.3.0` | Clasificador Random Forest de gestos |
+| joblib | `>=1.3.0` | Carga del modelo `modelo_rf_gestos_25f.joblib` |
+| pillow | `>=10.0.0` | Generación de imágenes/GIF de replay |
 
 ## Móvil (`volleyscan_flutter`)
 | Herramienta / Paquete | Versión | Notas |

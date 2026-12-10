@@ -28,11 +28,21 @@ Copiar `.env.example` a `.env` (en `Backend_VolleyScan/`) y a `.env.local` (en `
 ## Web (`VolleyScan_Next`)
 | Variable | Descripción | Obligatoria | Ejemplo |
 |---|---|---|---|
-| `NEXT_PUBLIC_API_URL` | URL base de la API REST del backend | No (por defecto `http://127.0.0.1:8000/api`) | `http://127.0.0.1:8000/api` |
+| `NEXT_PUBLIC_API_URL` | URL base de la API REST del backend Django | No (por defecto `http://127.0.0.1:8000/api`) | `http://127.0.0.1:8000/api` |
+| `NEXT_PUBLIC_FASTAPI_URL` | URL base del microservicio FastAPI biomecánico | No (por defecto `http://127.0.0.1:8001`) | `http://127.0.0.1:8001` |
 | `NEXT_PUBLIC_FIREBASE_API_KEY` | API Key de Firebase | No (solo si se usa Firebase) | `AIzaSyEjemploFalso123` |
 | `NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN` | Dominio de autenticación de Firebase | No | `proyecto-ejemplo.firebaseapp.com` |
 | `NEXT_PUBLIC_FIREBASE_PROJECT_ID` | ID del proyecto en Firebase | No | `proyecto-ejemplo` |
 | `NEXT_PUBLIC_FIREBASE_APP_ID` | ID de la aplicación en Firebase | No | `1:123456:web:abcdef` |
+
+## Microservicio Biomecánico (`VolleyScan_Next/backend`)
+Variables leídas desde `VolleyScan_Next/.env` en `backend/core/config.py`:
+
+| Variable | Descripción | Obligatoria | Ejemplo |
+|---|---|---|---|
+| `SERVER_HOST` | Host de escucha del servidor FastAPI | No (por defecto `0.0.0.0`) | `0.0.0.0` |
+| `SERVER_PORT` | Puerto de escucha del servidor FastAPI | No (por defecto `8001`) | `8001` |
+| `DEBUG` | Activa recarga automática en `uvicorn` (`true`, `1` o `t`) | No (por defecto `true`) | `true` |
 
 ## Móvil (`volleyscan_flutter`)
 En Flutter las URLs se configuran mediante `--dart-define` en tiempo de compilación (`lib/services/api_service.dart`):

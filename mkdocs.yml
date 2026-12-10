@@ -22,3 +22,21 @@ markdown_extensions:
           format: !!python/name:pymdownx.superfences.fence_code_format
 nav:
   - Inicio: index.md
+  - Manual Técnico:
+      - Propósito: technical/01-introduccion/proposito.md
+      - Glosario: technical/01-introduccion/glosario.md
+      - Patrón de diseño: technical/02-arquitectura/patron-diseno.md
+      - Diagrama de componentes: technical/02-arquitectura/diagrama-componentes.md
+      - Modelo de datos (DER): technical/02-arquitectura/modelo-datos-der.md
+      - Requisitos previos: technical/03-despliegue-configuracion/requisitos-previos.md
+      - Variables de entorno: technical/03-despliegue-configuracion/variables-entorno.md
+      - Instalación local: technical/03-despliegue-configuracion/instalacion-local.md
+      - Despliegue en producción: technical/03-despliegue-configuracion/despliegue-produccion.md
+      - Autenticación y seguridad: technical/04-apis-interfaces/autenticacion-seguridad.md
+      - Endpoints: technical/04-apis-interfaces/endpoints.md
+      - Logs y monitoreo: technical/05-mantenimiento-operaciones/logs-monitoreo.md
+      - Backups y recuperación: technical/05-mantenimiento-operaciones/backups-recuperacion.md
+      - Trazabilidad: technical/05-mantenimiento-operaciones/trazabilidad.md
+      - Decisiones de Arquitectura (ADR):
+          - ADR 0001 - Base de datos: technical/05-mantenimiento-operaciones/adr/0001-base-de-datos.md
+          - ADR 0002 - Historial de IA en Django + MySQL: technical/05-mantenimiento-operaciones/adr/0002-historial-ia-django-mysql.md

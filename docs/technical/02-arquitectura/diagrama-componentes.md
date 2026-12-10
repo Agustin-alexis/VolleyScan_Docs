@@ -1,17 +1,22 @@
 # Diagrama de componentes
 
-Diagrama de componentes reales del sistema VolleyScan:
+Diagrama de componentes reales del sistema VolleyScan en producción:
 
 ```mermaid
 flowchart LR
-    Web["VolleyScan_Next (Web Next.js)"] -->|HTTPS / JSON + JWT| API["API REST /api/..."]
+    Web["VolleyScan_Next (Web Next.js - Vercel)"] -->|HTTPS / JSON + JWT| API["API REST /api/..."]
     Web -->|En navegador| MediaPipe["MediaPipe Pose Landmarker (@mediapipe/tasks-vision)"]
-    Web -->|OAuth / Auth| Firebase["Firebase / Google OAuth"]
+    Web -->|HTTPS + WebSocket| FastAPI["volleyscan-fastapi (VolleyScan_Next/backend - Render)"]
+    Web -->|HTTPS / POST /chat| AIChat["volleyscan-chat-ia (chat_bot/VolleyIA/ia-fastapi - Render)"]
+    Web -->|OAuth / Auth| GoogleOAuth["Google OAuth"]
 
     Movil["volleyscan_flutter (Móvil Flutter)"] -->|HTTPS / JSON + JWT| API
-    Movil -.->|POST /chat| AIChat["Servicio IA Chat (externo, pendiente de integración)"]
+    Movil -->|HTTPS / POST /chat| AIChat
 
-    subgraph Backend ["Backend_VolleyScan (Django REST Framework)"]
+    AIChat -->|Perfil entrenador / JWT| API
+    AIChat -->|API Gemini| Gemini["Google Gemini API"]
+
+    subgraph Backend ["volleyscan-backend (Backend_VolleyScan - Django REST Framework en Render)"]
         API --> Auth["autenticacion"]
         API --> Analisis["analisis"]
         API --> Historial["historial"]
@@ -20,8 +25,10 @@ flowchart LR
         API --> Vinculos["vinculos"]
     end
 
-    API --> DB[("MySQL")]
-    API --> Media["Almacenamiento local (media/)"]
-    API -->|Validación tokens| GoogleOAuth["Google OAuth"]
+    API --> DB[("MySQL 8 (Aiven)")]
+    API --> Media["Almacenamiento de archivos (media/)"]
+    API -->|Validación tokens| GoogleOAuth
     API -->|Envío de correos| SMTP["Servidor SMTP"]
 ```
+
+Los microservicios `volleyscan-fastapi` (motor biomecánico MediaPipe) y `volleyscan-chat-ia` (asistente conversacional para entrenadores basado en Gemini) forman parte del ecosistema propio de VolleyScan y se despliegan como servicios independientes en Render.
