@@ -113,8 +113,8 @@
 > En `volleyscan/urls.py` se incluye `historial.urls` bajo el prefijo `api/`, y su única ruta es `/api/analisis/sesiones`.
 >
 > **Diferencia entre `analisis` y `historial`:**
-> - `POST /api/ia/analisis/sesiones` (`analisis`, con prefijo `/api/ia/`) es el módulo principal de historial consumido por `VolleyScan_Next` (`src/lib/historial/api.js` usa `PREFIJO = '/ia'`), que además ofrece `GET` (listado y detalle), `DELETE` y estadísticas.
-> - `POST /api/analisis/sesiones` (`historial`, sin `/ia/`) expone únicamente `POST` y guarda en las mismas tablas (`sesiones_analisis`, `repeticiones_analisis`, `errores_detectados`); es llamado desde `VolleyScan_Next/src/lib/historial/sesionAnalisis.js:77` (`TODO: confirmar` si `historial` quedará en desuso frente a `analisis`).
+> - `POST /api/ia/analisis/sesiones` (`analisis`, con prefijo `/api/ia/`) es el módulo principal y activo consumido tanto por `VolleyScan_Next` (`src/lib/historial/sesionAnalisis.js` y `src/lib/historial/api.js`) como por `volleyscan_flutter` (`lib/services/api_service.dart`); además ofrece `GET` (listado y detalle), `DELETE` y estadísticas.
+> - `POST /api/analisis/sesiones` (`historial`, sin `/ia/`) sigue montado en `volleyscan/urls.py` y coexiste escribiendo en las mismas tablas (`sesiones_analisis`, `repeticiones_analisis`, `errores_detectados`), pero actualmente **no tiene consumidores en web ni móvil** (solo es ejercitado por `scripts/pruebas_api/probar_historial.py`).
 
 ### `POST /api/analisis/sesiones`
 - **Rol requerido:** Autenticado (`IsAuthenticated`, con límite de peticiones `LimiteSesiones`).
@@ -137,10 +137,10 @@
 ### Perfil y seguridad
 - **`GET /api/usuario/perfil/`** — Rol: `atleta` (`EsAtleta`). Devuelve los datos del perfil del atleta autenticado (`200 OK`). Errores: `401`, `403`.
 - **`PUT /api/usuario/perfil/`** — Rol: `atleta`. Actualiza campos editables (`nombre`, `apellido`, `email`, `nivel`, `posicion`, `peso`, `estatura`, `fecha_nac`). Respuesta: `200 OK` con perfil actualizado. Errores: `400`, `401`, `403`.
-- **`DELETE /api/usuario/perfil/`** — Rol: `atleta`. Desactiva/elimina lógicamente la cuenta propia (`204 No Content` o `200 OK`; `TODO: confirmar` código exacto). Errores: `401`, `403`.
+- **`DELETE /api/usuario/perfil/`** — Rol: `atleta`. Desactiva lógicamente la cuenta propia (`activo = False` en `panel_usuario/perfil/views.py:30-34`). Respuesta: `204 No Content`. Errores: `401`, `403`.
 - **`PUT /api/usuario/perfil/password/`** — Rol: `atleta`. Parámetros: `password_actual`, `password_nueva`. Respuesta: `200 OK`. Errores: `400`, `401`, `403`.
 - **`POST /api/usuario/perfil/foto/`** — Rol: `atleta`. Parámetros: `multipart/form-data` con campo `foto` (JPG/PNG/WEBP). Respuesta: `200 OK` con `foto_url`. Errores: `400`, `401`, `403`, `413`, `429`.
-- **`DELETE /api/usuario/perfil/foto/`** — Rol: `atleta`. Elimina la foto de perfil (`200 OK` o `204 No Content`). Errores: `401`, `403`.
+- **`DELETE /api/usuario/perfil/foto/`** — Rol: `atleta`. Elimina la foto de perfil (`204 No Content` en `panel_usuario/perfil/views.py:99-105`). Errores: `401`, `403`.
 
 ### Dashboard, progreso y configuración
 - **`GET /api/usuario/dashboard/`** — Rol: `atleta`. Devuelve resumen del dashboard (último análisis, rutina del día, métricas). Respuesta: `200 OK`. Errores: `401`, `403`.
@@ -542,7 +542,14 @@
 
 ---
 
-### Sesiones de deportistas (Entrenador)
+### Sesiones y progreso de deportistas (Entrenador)
+
+#### `GET /api/ia/vinculos/deportistas/<atleta_id>/progreso`
+- **Rol requerido:** Entrenador (`DeportistaProgresoView`, requiere vínculo `aceptado` con el atleta).
+- **Parámetros (URL):** `atleta_id` (entero, ID del atleta).
+- **Parámetros (Query):** `tz` (entero opcional, desfase horario en minutos).
+- **Respuesta exitosa (`200 OK`):** Objeto JSON con el progreso del deportista (racha, actividad semanal, análisis, rutinas y logros).
+- **Errores posibles:** `401` (no autenticado), `403` (rol distinto de `entrenador`), `404` (sin vínculo aceptado con ese atleta).
 
 #### `GET /api/ia/vinculos/deportistas/<atleta_id>/sesiones`
 - **Rol requerido:** Entrenador (con vínculo `aceptado` con el atleta).
@@ -813,8 +820,9 @@
 
 ### Progreso, avisos, rutinas del entrenador, registro de rutinas y niveles
 
-#### Progreso del deportista
+#### Progreso y estadísticas
 - **`GET /api/ia/progreso`** — **Rol requerido:** Cualquier usuario autenticado (consulta únicamente su propio progreso). **Query:** `tz` (entero opcional, desfase horario en minutos, ej. `300`). **Respuesta (`200 OK`):** Racha, actividad semanal, análisis, rutinas, logros y actividad reciente. **Errores:** `401`.
+- **`GET /api/ia/estadisticas/entrenador`** — **Rol requerido:** Entrenador (`EstadisticasEntrenadorView`). Devuelve métricas agregadas del entrenador y sus deportistas vinculados. **Query:** `dias` (entero opcional, periodo en días), `tz` (entero opcional, desfase horario en minutos), `equipo` (entero opcional o `"todos"`). **Respuesta (`200 OK`):** Objeto JSON con estadísticas del periodo. **Errores:** `400` (`Equipo no válido.`), `401`, `403`.
 
 #### Avisos (campana y notificaciones)
 - **`GET /api/ia/avisos`** — **Rol requerido:** Cualquier usuario autenticado (solo sus avisos). **Query:** `soloNoLeidas` (`1`/`true`, opcional), `limite` (entero `1..100`, por defecto `30`), `todas` (`1`/`true`, opcional; incluye todas las notificaciones). **Respuesta (`200 OK`):** `{ "avisos": [...], "noLeidas": 2 }`. **Errores:** `401`.

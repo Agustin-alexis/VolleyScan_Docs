@@ -12,11 +12,8 @@ VolleyScan resuelve la falta de herramientas accesibles para el seguimiento estr
 - Panel de usuario (atleta): dashboard con métricas de progreso, rutinas diarias, contenido educativo, perfil personal, foto de perfil, configuración de preferencias y avisos.
 - Panel de entrenador: gestión de atletas vinculados, asignación de rutinas y seguimiento.
 - Gestión de vínculos entre atletas y entrenadores.
+- Asistente conversacional de IA para entrenadores (`volleyscan-chat-ia`, en `chat_bot/VolleyIA/ia-fastapi`, basado en FastAPI y Google Gemini API), integrado con la aplicación web y la aplicación móvil.
 - Acceso multiplataforma mediante aplicación web (`VolleyScan_Next`) y aplicación móvil (`volleyscan_flutter`) conectadas a la API REST (`Backend_VolleyScan`).
-
-**Funcionalidades en desarrollo:**
-
-- Servicio de chat con entrenador virtual en móvil (`AI_API_URL` en `volleyscan_flutter`; `TODO: confirmar` repositorio/estado del servicio externo).
 
 **El sistema no hace:**
 

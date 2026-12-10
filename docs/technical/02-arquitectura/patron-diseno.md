@@ -16,6 +16,6 @@ Con base en la estructura del código y en `BITACORA_AVANCE.md`, este patrón ap
 - **Modularidad por dominio en el backend:** Dividir `Backend_VolleyScan` en aplicaciones específicas (`autenticacion`, `analisis`, `historial`, `panel_usuario`, `panel_entrenador`, `vinculos`) facilita aislar cada módulo funcional.
 
 - **Selección del stack tecnológico:**
-  - **Django REST Framework:** `TODO: confirmar` la razón de su elección frente a otras alternativas (el proyecto implementa autenticación propia con `PyJWT` y `bcrypt` y modelos con `managed = False` sobre MySQL).
+  - **Django REST Framework:** Elegido por su madurez para estructurar APIs REST modulares en Python (`APIView`, serializadores, paginación, throttling por alcance y permisos declarativos como `EsAtleta`, `EsEntrenador` y `EsAdministrador`), integrándose sobre el esquema MySQL existente (`managed = False`) con autenticación JWT propia (`PyJWT` + `bcrypt`) sin acoplarse al modelo de usuarios interno de Django.
   - **Next.js:** Seleccionado como framework de React con enrutamiento y renderizado integrados para el panel web.
   - **Flutter:** Elegido para mantener un único código base orientado a Android e iOS.

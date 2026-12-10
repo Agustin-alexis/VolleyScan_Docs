@@ -40,3 +40,18 @@ nav:
       - Decisiones de Arquitectura (ADR):
           - ADR 0001 - Base de datos: technical/05-mantenimiento-operaciones/adr/0001-base-de-datos.md
           - ADR 0002 - Historial de IA en Django + MySQL: technical/05-mantenimiento-operaciones/adr/0002-historial-ia-django-mysql.md
+  - Manual de Usuario:
+      - Control de cambios: user-manual/control-de-cambios.md
+      - Primeros pasos:
+          - Bienvenida y requisitos: user-manual/01-primeros-pasos/bienvenida-y-requisitos.md
+          - Inicio de sesión y registro: user-manual/01-primeros-pasos/inicio-sesion.md
+          - Recuperación de contraseña: user-manual/01-primeros-pasos/recuperacion-clave.md
+      - Gestión de perfil:
+          - Datos personales y seguridad: user-manual/02-gestion-perfil/datos-personales.md
+          - Roles y permisos: user-manual/02-gestion-perfil/roles-y-permisos.md
+      - Guías operativas:
+          - Análisis biomecánico de video: user-manual/03-guias-operativas/analisis-video.md
+          - Gestión de jugadores, equipos y rutinas: user-manual/03-guias-operativas/gestion-jugadores.md
+          - Reportes y analítica: user-manual/03-guias-operativas/reportes-y-analitica.md
+      - Preguntas frecuentes (FAQ): user-manual/04-preguntas-frecuentes/faq.md
+      - Alertas y resolución de problemas: user-manual/05-resolucion-problemas/alertas-y-errores.md
