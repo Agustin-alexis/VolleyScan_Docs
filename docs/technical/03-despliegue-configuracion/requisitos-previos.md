@@ -17,7 +17,6 @@
 | PyMySQL | `1.2.3` | Conector MySQL en Python puro |
 | pillow | `13.0.0` | Procesamiento de imágenes |
 | python-dotenv | `1.2.4` | Carga de variables de entorno |
-| google-auth | `2.62.0` | Autenticación con Google |
 | bcrypt | `5.0.0` | Hashing de contraseñas |
 | cryptography | `50.0.2` | Soporte criptográfico |
 | requests | `2.34.2` | Peticiones HTTP |
@@ -31,7 +30,6 @@
 | react | `19.2.4` | Librería UI |
 | react-dom | `19.2.4` | Renderizado DOM |
 | chart.js | `^4.5.1` | Gráficos |
-| @react-oauth/google | `^0.13.5` | OAuth de Google |
 | @mediapipe/tasks-vision | `^1.0.1` | Detección de pose (33 landmarks) en el navegador |
 | react-icons | `^5.7.0` | Iconos |
 | tailwindcss | `^4` | Estilos (devDependency) |

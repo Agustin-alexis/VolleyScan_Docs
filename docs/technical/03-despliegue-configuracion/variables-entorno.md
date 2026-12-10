@@ -16,7 +16,6 @@ Copiar `.env.example` a `.env` (en `Backend_VolleyScan/`) y a `.env.local` (en `
 | `DB_PASSWORD` | Contraseña del usuario de MySQL | Sí | `mi_password_mysql` |
 | `DB_HOST` | Host del servidor MySQL | No (por defecto `127.0.0.1`) | `127.0.0.1` |
 | `DB_PORT` | Puerto del servidor MySQL | No (por defecto `3306`) | `3306` |
-| `GOOGLE_CLIENT_ID` | Client ID de Google OAuth para validar tokens de Google | No (solo si se usa login con Google) | `123456789-abc.apps.googleusercontent.com` |
 | `FRONTEND_URL` | URL base del frontend web (usada en enlaces de recuperación) | No (por defecto `http://localhost:3000`) | `http://localhost:3000` |
 | `EMAIL_HOST` | Servidor SMTP para envío de correos | No (por defecto `smtp.gmail.com`) | `smtp.gmail.com` |
 | `EMAIL_PORT` | Puerto del servidor SMTP | No (por defecto `587`) | `587` |
@@ -30,10 +29,6 @@ Copiar `.env.example` a `.env` (en `Backend_VolleyScan/`) y a `.env.local` (en `
 |---|---|---|---|
 | `NEXT_PUBLIC_API_URL` | URL base de la API REST del backend Django | No (por defecto `http://127.0.0.1:8000/api`) | `http://127.0.0.1:8000/api` |
 | `NEXT_PUBLIC_FASTAPI_URL` | URL base del microservicio FastAPI biomecánico | No (por defecto `http://127.0.0.1:8001`) | `http://127.0.0.1:8001` |
-| `NEXT_PUBLIC_FIREBASE_API_KEY` | API Key de Firebase | No (solo si se usa Firebase) | `AIzaSyEjemploFalso123` |
-| `NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN` | Dominio de autenticación de Firebase | No | `proyecto-ejemplo.firebaseapp.com` |
-| `NEXT_PUBLIC_FIREBASE_PROJECT_ID` | ID del proyecto en Firebase | No | `proyecto-ejemplo` |
-| `NEXT_PUBLIC_FIREBASE_APP_ID` | ID de la aplicación en Firebase | No | `1:123456:web:abcdef` |
 
 ## Microservicio Biomecánico (`VolleyScan_Next/backend`)
 Variables leídas desde `VolleyScan_Next/.env` en `backend/core/config.py`:

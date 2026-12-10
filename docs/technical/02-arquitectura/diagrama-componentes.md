@@ -8,7 +8,6 @@ flowchart LR
     Web -->|En navegador| MediaPipe["MediaPipe Pose Landmarker (@mediapipe/tasks-vision)"]
     Web -->|HTTPS + WebSocket| FastAPI["volleyscan-fastapi (VolleyScan_Next/backend - Render)"]
     Web -->|HTTPS / POST /chat| AIChat["volleyscan-chat-ia (chat_bot/VolleyIA/ia-fastapi - Render)"]
-    Web -->|OAuth / Auth| GoogleOAuth["Google OAuth"]
 
     Movil["volleyscan_flutter (Móvil Flutter)"] -->|HTTPS / JSON + JWT| API
     Movil -->|HTTPS / POST /chat| AIChat
@@ -27,7 +26,6 @@ flowchart LR
 
     API --> DB[("MySQL 8 (Aiven)")]
     API --> Media["Almacenamiento de archivos (media/)"]
-    API -->|Validación tokens| GoogleOAuth
     API -->|Envío de correos| SMTP["Servidor SMTP"]
 ```
 

@@ -3,7 +3,7 @@
 Guía de arquitectura desplegada, variables de entorno y procedimiento de base de datos para el entorno de producción de VolleyScan.
 
 > [!NOTE]
-> Actualmente los repositorios no incluyen archivos declarativos de plataforma (`render.yaml`, `Procfile` ni `vercel.json`); los comandos de compilación y arranque se configuran directamente en los paneles de Render y Vercel. `Backend_VolleyScan` cuenta con un `Dockerfile` de referencia con `gunicorn` y `whitenoise`.
+> El despliegue en producción se realiza directamente con los runtimes gestionados de Render y Vercel (no utiliza Docker). Los repositorios no incluyen `render.yaml`, `Procfile` ni `vercel.json`, por lo que la configuración de compilación y arranque se administra en los paneles de cada plataforma.
 
 ---
 
@@ -18,11 +18,20 @@ Guía de arquitectura desplegada, variables de entorno y procedimiento de base d
 | **Web (Next.js)** | `VolleyScan_Next/volleyscan/` | Vercel | `volley-scan-next` | `https://volley-scan-next.vercel.app` |
 | **Aplicación Móvil (Flutter)** | `volleyscan_flutter/` | Compilación distribuida (Android / iOS / Desktop) | `volleyscan_mobile` | Consume por defecto `volleyscan-backend` y `volleyscan-chat-ia` |
 
-### Comandos de arranque de referencia
-- **Backend Django (`Backend_VolleyScan`):** `gunicorn volleyscan.wsgi:application --bind 0.0.0.0:$PORT --workers 3 --timeout 120` (con `python manage.py collectstatic --noinput` en build; `whitenoise` sirve estáticos).
-- **FastAPI Biomecánico (`VolleyScan_Next`):** `uvicorn main:app --host 0.0.0.0 --port $PORT` (dependencias en `VolleyScan_Next/requirements.txt`).
-- **Chat IA (`chat_bot/VolleyIA/ia-fastapi`):** `uvicorn main:app --host 0.0.0.0 --port $PORT` (dependencias en `chat_bot/VolleyIA/ia-fastapi/requirements.txt`).
-- **Web Next.js (`VolleyScan_Next/volleyscan`):** `npm run build` / `npm run start` gestionado automáticamente por Vercel (`next.config.mjs`).
+### Configuración real de despliegue por servicio
+
+| Servicio | Plataforma | Repositorio | Rama | Directorio raíz | Runtime / Framework | Comando de build / instalación | Comando de arranque / salida | Auto-deploy |
+|---|---|---|---|---|---|---|---|---|
+| `volleyscan-backend` | Render | `Backend_VolleyScan` | `develop` | *(vacío — raíz del repo)* | Python 3 | `pip install -r requirements.txt gunicorn` | `python manage.py migrate --noinput && gunicorn volleyscan.wsgi:application` | Sí (en cada commit) |
+| `volleyscan-fastapi` | Render | `VolleyScan_Next` | `main` | *(vacío — `main.py` en raíz)* | Python 3 | `pip install -r requirements.txt` | `uvicorn main:app --host 0.0.0.0 --port $PORT` | Sí (en cada commit) |
+| `volleyscan-chat-ia` | Render | `chat_bot` | `develop` | `VolleyIA/ia-fastapi` | Python 3 | `pip install -r requirements.txt` | `uvicorn main:app --host 0.0.0.0 --port $PORT` | Sí (en cada commit) |
+| `volley-scan-next` (Web) | Vercel | `VolleyScan_Next` | `main` | `volleyscan` | Next.js (Node.js por defecto en Vercel; `package.json` no define `engines`) | Instalación y build por defecto de Vercel (`npm install` / `next build`) | Directorio de salida por defecto de Next.js en Vercel | Sí (en cada commit) |
+
+### Observaciones de despliegue
+
+1. El backend ejecuta `python manage.py migrate --noinput` en cada arranque; como los modelos de negocio de VolleyScan están definidos con `managed = False`, esta operación solo afecta a las 10 tablas internas de Django.
+2. El comando de build del backend incluye `gunicorn` explícitamente (`pip install -r requirements.txt gunicorn`); actualmente `gunicorn==23.0.0` sí figura en `Backend_VolleyScan/requirements.txt` (línea 25), por lo que el paquete queda declarado en ambos lugares.
+3. Los cuatro servicios se despliegan automáticamente en cada commit a su rama configurada; al no existir `render.yaml` ni `vercel.json` en los repositorios, la configuración de despliegue vive únicamente en los paneles de Render y Vercel.
 
 ---
 
@@ -47,7 +56,6 @@ Leídas en `Backend_VolleyScan/volleyscan/settings.py`:
 | `CORS_ALLOWED_ORIGINS` | Sí | Lista separada por comas de orígenes web autorizados (debe incluir el dominio de Vercel). |
 | `CSRF_TRUSTED_ORIGINS` | Sí | Lista separada por comas de orígenes confiables para protección CSRF (con esquema `https://`). |
 | `FRONTEND_URL` | Sí | URL base del frontend web en Vercel usada para construir enlaces de invitación y recuperación de contraseña. |
-| `GOOGLE_CLIENT_ID` | Recomendada | Identificador OAuth de Google para validar el inicio de sesión con Google. |
 | `EMAIL_HOST` | Recomendada | Servidor SMTP para envío de correos transaccionales. |
 | `EMAIL_PORT` | Recomendada | Puerto del servidor SMTP (TLS). |
 | `EMAIL_HOST_USER` | Recomendada | Cuenta/usuario de autenticación SMTP. |
@@ -94,7 +102,6 @@ Leídas en `VolleyScan_Next/volleyscan/src/`:
 | `NEXT_PUBLIC_API_URL` | Sí | URL base de la API REST de Django en Render (incluyendo `/api`). |
 | `NEXT_PUBLIC_FASTAPI_URL` | Sí | URL base del microservicio biomecánico FastAPI en Render (HTTP y derivación WebSocket). |
 | `NEXT_PUBLIC_CHAT_API_URL` | Sí | URL base del microservicio Chat IA en Render. |
-| `NEXT_PUBLIC_GOOGLE_CLIENT_ID` | Recomendada | Client ID de Google OAuth para habilitar el botón de inicio de sesión con Google en web. |
 | `NEXT_PUBLIC_APP_VERSION` | No | Versión visible en el modal de información de la aplicación. |
 | `NEXT_PUBLIC_APP_BUILD` | No | Número de compilación visible en el modal de información. |
 

@@ -2,7 +2,7 @@
 
 ## Módulo `autenticacion` (`/api/auth/...`)
 > [!NOTE]
-> Las rutas `/api/auth/login` y `/api/auth/registro` están definidas en `panel_entrenador/urls.py` porque `LoginView` y `RegistroView` residen en esa app; `/api/auth/google` se enruta desde `volleyscan/urls.py` hacia `panel_usuario.google.GoogleLoginView`; y `/api/auth/recuperar` y `/api/auth/restablecer` provienen de `autenticacion/urls.py`.
+> Las rutas `/api/auth/login` y `/api/auth/registro` están definidas en `panel_entrenador/urls.py` porque `LoginView` y `RegistroView` residen en esa app; y `/api/auth/recuperar` y `/api/auth/restablecer` provienen de `autenticacion/urls.py`.
 
 ### `POST /api/auth/login`
 - **Rol requerido:** Público (sin token).
@@ -41,11 +41,8 @@
 ```
 - **Errores posibles:** `400` (validación de campos), `409` (correo ya registrado).
 
-### `POST /api/auth/google`
-- **Rol requerido:** Público (sin token).
-- **Parámetros (JSON):** `credential` (string, requerido; token ID emitido por Google).
-- **Respuesta exitosa (`200 OK`):** Devuelve `{ "access": "...", "usuario": { ... } }`.
-- **Errores posibles:** `400` (campo faltante o inválido), `401` (token de Google inválido), `403` (cuenta inactiva), `503` (`GOOGLE_CLIENT_ID` no configurado).
+> [!NOTE]
+> `POST /api/auth/google` existe en el backend pero el inicio de sesión con Google está deshabilitado en la web y en la app móvil.
 
 ### `POST /api/auth/recuperar`
 - **Rol requerido:** Público (sin token).
