@@ -7,8 +7,8 @@
 - **Control de acceso por roles:** El campo `usuarios.rol` define los permisos (`atleta`, `entrenador`, `admin`).
 - **Recuperación de contraseña:** Soporta recuperación y restablecimiento de contraseña mediante token firmado enviado por SMTP.
 
-> [!NOTE]
-> `POST /api/auth/google` existe en el backend pero el inicio de sesión con Google está deshabilitado en la web y en la app móvil.
+!!! note "Nota"
+    `POST /api/auth/google` existe en el backend pero el inicio de sesión con Google está deshabilitado en la web y en la app móvil.
 
 ### Flujo de autenticación JWT y control de sesiones
 
@@ -66,8 +66,8 @@ En `vinculos/views.py`, las vistas heredan de clases base con control explícito
 - **`_Publica` y `InvitacionEnlaceView`:** Público por diseño (`authentication_classes = []`, `permission_classes = [AllowAny]`) para previsualizar enlaces de invitación en modo solo lectura. Genera tokens de 256 bits (`secrets.token_urlsafe(32)`), los almacena como hash SHA-256, devuelve una respuesta mínima con el correo enmascarado (`emailPista`) y valida el vencimiento (`vence_en`).
 
 ## Análisis de permisos por módulo
-> [!NOTE]
-> `ProgresoView` (`vinculos/views.py:322`) no acepta `usuario_id` por parámetro: cualquier usuario autenticado puede consultarlo, pero únicamente accede a su propio progreso (`usuario_id_de(request)`).
+!!! note "Nota"
+    `ProgresoView` (`vinculos/views.py:322`) no acepta `usuario_id` por parámetro: cualquier usuario autenticado puede consultarlo, pero únicamente accede a su propio progreso (`usuario_id_de(request)`).
 
 | Módulo | `permission_classes` efectivo | Verificación de rol | Vistas que aceptan cualquier token válido sin exigir rol | Verifica propiedad |
 |---|---|---|---|---|

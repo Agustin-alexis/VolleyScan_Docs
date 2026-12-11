@@ -11,8 +11,8 @@
 | `volleyscan_flutter` | Aplicación móvil multiplataforma | Dart, Flutter | `main` | APK (compilación distribuida) |
 | `VolleyScan_Docs` | Manual técnico y manual de usuario | Markdown, MkDocs Material | `main` | GitHub Pages vía GitHub Actions (`.github/workflows/deploy-docs.yml`, `https://agustin-alexis.github.io/VolleyScan_Docs/`) |
 
-> [!IMPORTANT]
-> La rama `main` de `Backend_VolleyScan` y `chat_bot` solo tiene el commit inicial, así que después de clonarlos hay que ejecutar `git checkout develop`.
+!!! important "Importante"
+    La rama `main` de `Backend_VolleyScan` y `chat_bot` solo tiene el commit inicial, así que después de clonarlos hay que ejecutar `git checkout develop`.
 
 ## 1. Base de datos (MySQL)
 Los modelos de `Backend_VolleyScan` tienen `managed = False`, por lo que Django **no** crea ni migra las tablas de negocio. Importa el esquema y triggers desde `Backend_VolleyScan/database/volleyscan_schema.sql`:
@@ -77,8 +77,8 @@ flutter pub get
 flutter run --dart-define=API_URL=http://127.0.0.1:8000/api --dart-define=CHAT_API_URL=http://127.0.0.1:8010
 ```
 
-> [!NOTE]
-> En `volleyscan_flutter`, el cliente del asistente conversacional (`lib/services/chat_ia_service.dart`) lee la constante `CHAT_API_URL` (por defecto `https://volleyscan-chat-ia.onrender.com`). En emulador Android local usar `http://10.0.2.2:8000/api` y `http://10.0.2.2:8010`.
+!!! note "Nota"
+    En `volleyscan_flutter`, el cliente del asistente conversacional (`lib/services/chat_ia_service.dart`) lee la constante `CHAT_API_URL` (por defecto `https://volleyscan-chat-ia.onrender.com`). En emulador Android local usar `http://10.0.2.2:8000/api` y `http://10.0.2.2:8010`.
 
 ## 7. Verificación
 - **Backend Django:** Abrir `http://127.0.0.1:8000/api/` o probar un endpoint (por ejemplo `POST /api/auth/login`).

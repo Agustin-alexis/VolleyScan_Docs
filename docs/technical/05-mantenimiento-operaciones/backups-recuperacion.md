@@ -1,7 +1,7 @@
 # Backups y recuperación
 
-> [!NOTE]
-> Este es el procedimiento recomendado para respaldar y restaurar la base de datos MySQL (`volleyscan`). **Actualmente no está automatizado** en los repositorios (no existen tareas cron ni scripts programados; en `Backend_VolleyScan/` solo se conserva el esquema oficial `database/volleyscan_schema.sql` y un respaldo manual puntual `respaldo_antes_replay.sql`).
+!!! note "Nota"
+    Este es el procedimiento recomendado para respaldar y restaurar la base de datos MySQL (`volleyscan`). **Actualmente no está automatizado** en los repositorios (no existen tareas cron ni scripts programados; en `Backend_VolleyScan/` solo se conserva el esquema oficial `database/volleyscan_schema.sql` y un respaldo manual puntual `respaldo_antes_replay.sql`).
 
 ## Respaldo con `mysqldump`
 Guardar siempre los archivos **fuera del repositorio** (por ejemplo, en `D:\backups\volleyscan\`) e incluir la fecha en el nombre del archivo para evitar sobrescrituras y no subir datos al control de versiones.
@@ -22,8 +22,8 @@ $fecha = Get-Date -Format "yyyy-MM-dd"
 mysqldump -u root -p --no-data --routines --triggers volleyscan > "D:\backups\volleyscan\volleyscan_schema_$fecha.sql"
 ```
 
-> [!WARNING]
-> Un script SQL exportado con `CREATE DATABASE` / `CREATE SCHEMA` y `DROP TABLE IF EXISTS` (como los generados por defecto por `mysqldump` o `Backend_VolleyScan/database/volleyscan_schema.sql`) **sobrescribe y elimina las tablas existentes y sus datos** al ejecutarse sobre una base de datos activa.
+!!! warning "Advertencia"
+    Un script SQL exportado con `CREATE DATABASE` / `CREATE SCHEMA` y `DROP TABLE IF EXISTS` (como los generados por defecto por `mysqldump` o `Backend_VolleyScan/database/volleyscan_schema.sql`) **sobrescribe y elimina las tablas existentes y sus datos** al ejecutarse sobre una base de datos activa.
 
 ## Restauración
 1. Verificar que el servidor MySQL (`8.0`) esté en ejecución y que la ruta del respaldo exista fuera del repositorio.

@@ -13,8 +13,8 @@ En el código fuente existen loggers declarados por módulo mediante `logging.ge
 | `vinculos/avisos.py` | `EXCEPTION` | Traza de error cuando falla la inserción de una notificación en `notificaciones` para un `usuario_id`. |
 | `vinculos/correo.py` | `EXCEPTION` | En `enviar_invitacion` captura cualquier `Exception` al enviar por SMTP (retorna `False` sin interrumpir el flujo) y registra la traza con `log.exception("No se pudo enviar la invitación a %s", destino)`. Al incluir la dirección de correo en el mensaje, conviene enmascararla si se habilita persistencia de logs en disco. |
 
-> [!NOTE]
-> Los ejemplos y registros de logs nunca deben incluir contraseñas, tokens JWT, claves secretas (`DJANGO_SECRET_KEY`, `DB_PASSWORD`) ni datos personales sensibles.
+!!! note "Nota"
+    Los ejemplos y registros de logs nunca deben incluir contraseñas, tokens JWT, claves secretas (`DJANGO_SECRET_KEY`, `DB_PASSWORD`) ni datos personales sensibles.
 
 ### Ejemplo de salida actual en consola (sin datos sensibles)
 ```text

@@ -2,8 +2,8 @@
 
 Guía de arquitectura desplegada, variables de entorno y procedimiento de base de datos para el entorno de producción de VolleyScan.
 
-> [!NOTE]
-> El despliegue en producción se realiza directamente con los runtimes gestionados de Render y Vercel (no utiliza Docker). Los repositorios no incluyen `render.yaml`, `Procfile` ni `vercel.json`, por lo que la configuración de compilación y arranque se administra en los paneles de cada plataforma.
+!!! note "Nota"
+    El despliegue en producción se realiza directamente con los runtimes gestionados de Render y Vercel (no utiliza Docker). Los repositorios no incluyen `render.yaml`, `Procfile` ni `vercel.json`, por lo que la configuración de compilación y arranque se administra en los paneles de cada plataforma.
 
 ---
 
@@ -55,8 +55,8 @@ flowchart LR
 
 ## 2. Variables de entorno de producción
 
-> [!IMPORTANT]
-> Por seguridad, en esta documentación se listan únicamente los **nombres y descripciones** de las variables. Los valores reales, contraseñas, claves API y cadenas de conexión se administran exclusivamente en los paneles de Render, Vercel y Aiven.
+!!! important "Importante"
+    Por seguridad, en esta documentación se listan únicamente los **nombres y descripciones** de las variables. Los valores reales, contraseñas, claves API y cadenas de conexión se administran exclusivamente en los paneles de Render, Vercel y Aiven.
 
 ### Backend Django (`volleyscan-backend` en Render)
 Leídas en `Backend_VolleyScan/volleyscan/settings.py`:
@@ -109,8 +109,8 @@ Leídas en `chat_bot/VolleyIA/ia-fastapi/main.py`, `app/services/gemini_services
 | `UMBRAL_RESUMEN` | No | Cantidad de mensajes a partir de la cual se resume el historial de la conversación. |
 | `MENSAJES_RECIENTES` | No | Cantidad de mensajes recientes conservados sin resumir tras alcanzar el umbral. |
 
-> [!NOTE]
-> Las variables `OLLAMA_HOST`, `OLLAMA_MODELO`, `OLLAMA_MODELO_RAPIDO`, `OLLAMA_KEEP_ALIVE`, `OLLAMA_TIMEOUT` y `OLLAMA_MAX_CONCURRENTES` de `app/config.py` corresponden únicamente a ejecución local con Ollama y no son necesarias en producción con Gemini.
+!!! note "Nota"
+    Las variables `OLLAMA_HOST`, `OLLAMA_MODELO`, `OLLAMA_MODELO_RAPIDO`, `OLLAMA_KEEP_ALIVE`, `OLLAMA_TIMEOUT` y `OLLAMA_MAX_CONCURRENTES` de `app/config.py` corresponden únicamente a ejecución local con Ollama y no son necesarias en producción con Gemini.
 
 ### Web Next.js (`volley-scan-next` en Vercel)
 Leídas en `VolleyScan_Next/volleyscan/src/`:

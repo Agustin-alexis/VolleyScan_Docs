@@ -2,8 +2,8 @@
 
 Copiar `.env.example` a `.env` (en `Backend_VolleyScan/`) y a `.env.local` (en `VolleyScan_Next/volleyscan/`) y completar los valores correspondientes.
 
-> [!NOTE]
-> El backend utiliza **`PyMySQL`** como conector real de MySQL (`pymysql.install_as_MySQLdb()` en `volleyscan/settings.py`); `mysqlclient` no se utiliza en tiempo de ejecución.
+!!! note "Nota"
+    El backend utiliza **`PyMySQL`** como conector real de MySQL (`pymysql.install_as_MySQLdb()` en `volleyscan/settings.py`); `mysqlclient` no se utiliza en tiempo de ejecución.
 
 ## Backend (`Backend_VolleyScan`)
 | Variable | Descripción | Obligatoria | Ejemplo |

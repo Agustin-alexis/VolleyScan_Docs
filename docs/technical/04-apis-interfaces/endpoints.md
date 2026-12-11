@@ -1,8 +1,8 @@
 # Endpoints
 
 ## Módulo `autenticacion` (`/api/auth/...`)
-> [!NOTE]
-> Las rutas `/api/auth/login` y `/api/auth/registro` están definidas en `panel_entrenador/urls.py` porque `LoginView` y `RegistroView` residen en esa app; y `/api/auth/recuperar` y `/api/auth/restablecer` provienen de `autenticacion/urls.py`.
+!!! note "Nota"
+    Las rutas `/api/auth/login` y `/api/auth/registro` están definidas en `panel_entrenador/urls.py` porque `LoginView` y `RegistroView` residen en esa app; y `/api/auth/recuperar` y `/api/auth/restablecer` provienen de `autenticacion/urls.py`.
 
 ### `POST /api/auth/login`
 - **Rol requerido:** Público (sin token).
@@ -41,8 +41,8 @@
 ```
 - **Errores posibles:** `400` (validación de campos), `409` (correo ya registrado).
 
-> [!NOTE]
-> `POST /api/auth/google` existe en el backend pero el inicio de sesión con Google está deshabilitado en la web y en la app móvil.
+!!! note "Nota"
+    `POST /api/auth/google` existe en el backend pero el inicio de sesión con Google está deshabilitado en la web y en la app móvil.
 
 ### `POST /api/auth/recuperar`
 - **Rol requerido:** Público (sin token).
@@ -68,8 +68,8 @@
 
 
 ## Módulo `analisis` (`/api/ia/analisis/...`)
-> [!NOTE]
-> En `volleyscan/urls.py` se incluye `analisis.urls` bajo el prefijo `api/ia/`, por lo que las rutas completas inician en `/api/ia/analisis/...`. Los módulos `analisis` y `vinculos` comparten el prefijo `/api/ia/`.
+!!! note "Nota"
+    En `volleyscan/urls.py` se incluye `analisis.urls` bajo el prefijo `api/ia/`, por lo que las rutas completas inician en `/api/ia/analisis/...`. Los módulos `analisis` y `vinculos` comparten el prefijo `/api/ia/`.
 
 ### `POST /api/ia/analisis/sesiones`
 - **Rol requerido:** Autenticado (`IsAuthenticated`, cualquier usuario registrado en `usuarios`).
@@ -109,12 +109,12 @@
 
 
 ## Módulo `historial` (`/api/analisis/...`)
-> [!NOTE]
-> En `volleyscan/urls.py` se incluye `historial.urls` bajo el prefijo `api/`, y su única ruta es `/api/analisis/sesiones`.
->
-> **Diferencia entre `analisis` y `historial`:**
-> - `POST /api/ia/analisis/sesiones` (`analisis`, con prefijo `/api/ia/`) es el módulo principal y activo consumido tanto por `VolleyScan_Next` (`src/lib/historial/sesionAnalisis.js` y `src/lib/historial/api.js`) como por `volleyscan_flutter` (`lib/services/api_service.dart`); además ofrece `GET` (listado y detalle), `DELETE` y estadísticas.
-> - `POST /api/analisis/sesiones` (`historial`, sin `/ia/`) sigue montado en `volleyscan/urls.py` y coexiste escribiendo en las mismas tablas (`sesiones_analisis`, `repeticiones_analisis`, `errores_detectados`), pero actualmente **no tiene consumidores en web ni móvil** (solo es ejercitado por `scripts/pruebas_api/probar_historial.py`).
+!!! note "Nota"
+    En `volleyscan/urls.py` se incluye `historial.urls` bajo el prefijo `api/`, y su única ruta es `/api/analisis/sesiones`.
+
+    **Diferencia entre `analisis` y `historial`:**
+    - `POST /api/ia/analisis/sesiones` (`analisis`, con prefijo `/api/ia/`) es el módulo principal y activo consumido tanto por `VolleyScan_Next` (`src/lib/historial/sesionAnalisis.js` y `src/lib/historial/api.js`) como por `volleyscan_flutter` (`lib/services/api_service.dart`); además ofrece `GET` (listado y detalle), `DELETE` y estadísticas.
+    - `POST /api/analisis/sesiones` (`historial`, sin `/ia/`) sigue montado en `volleyscan/urls.py` y coexiste escribiendo en las mismas tablas (`sesiones_analisis`, `repeticiones_analisis`, `errores_detectados`), pero actualmente **no tiene consumidores en web ni móvil** (solo es ejercitado por `scripts/pruebas_api/probar_historial.py`).
 
 ### `POST /api/analisis/sesiones`
 - **Rol requerido:** Autenticado (`IsAuthenticated`, con límite de peticiones `LimiteSesiones`).
@@ -178,9 +178,9 @@
 
 
 ## Módulo `vinculos` (`/api/ia/...`)
-> [!NOTE]
-> En `volleyscan/urls.py` se incluye `vinculos.urls` bajo el prefijo `api/ia/` (prefijo compartido con el módulo `analisis`). Todas las rutas aceptan barra final opcional (`/?`).
-> Este primer bloque cubre **vínculos atleta–entrenador, equipos e invitaciones** (las rutas de progreso, sesiones de deportistas, avisos, rutinas, niveles, horario y partidos se documentan en el bloque siguiente).
+!!! note "Nota"
+    En `volleyscan/urls.py` se incluye `vinculos.urls` bajo el prefijo `api/ia/` (prefijo compartido con el módulo `analisis`). Todas las rutas aceptan barra final opcional (`/?`).
+    Este primer bloque cubre **vínculos atleta–entrenador, equipos e invitaciones** (las rutas de progreso, sesiones de deportistas, avisos, rutinas, niveles, horario y partidos se documentan en el bloque siguiente).
 
 ### Vínculos atleta–entrenador (Atleta y Entrenador)
 
@@ -851,8 +851,8 @@
 
 
 ## Módulo `panel_entrenador` (`/api/panel/...` y `/api/admin/...`)
-> [!NOTE]
-> En `panel_entrenador/urls.py` se exponen las rutas del panel de entrenador bajo `/api/panel/...` (`equipos`, `integrantes`, `deportistas`, `horarios`, `plantillas`, `partidos`, `estadisticas`, `analisis`, `dashboard`, `perfil`, `configuracion`), las rutas de autenticación (`/api/auth/login`, `/api/auth/me`, `/api/auth/registro`) y la administración de entrenadores (`/api/admin/entrenadores*`).
+!!! note "Nota"
+    En `panel_entrenador/urls.py` se exponen las rutas del panel de entrenador bajo `/api/panel/...` (`equipos`, `integrantes`, `deportistas`, `horarios`, `plantillas`, `partidos`, `estadisticas`, `analisis`, `dashboard`, `perfil`, `configuracion`), las rutas de autenticación (`/api/auth/login`, `/api/auth/me`, `/api/auth/registro`) y la administración de entrenadores (`/api/admin/entrenadores*`).
 
 ### Rutas del panel (`/api/panel/...`)
 Todas las rutas `/api/panel/...` requieren rol **Entrenador** (`EsEntrenador`) y restringen los datos a los recursos propiedad del entrenador autenticado.
