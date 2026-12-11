@@ -1,0 +1,1838 @@
+
+<!doctype html>
+<html lang="es" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Manual Técnico y Manual de Usuario de VolleyScan">
+      
+      
+      
+      
+        <link rel="prev" href="../../03-despliegue-configuracion/despliegue-produccion/">
+      
+      
+        <link rel="next" href="../endpoints/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Autenticación y seguridad - VolleyScan - Documentación</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.57a0d79d.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    <body dir="ltr">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#autenticacion-y-seguridad" class="md-skip">
+          Saltar a contenido
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Cabecera">
+    <a href="../../.." title="VolleyScan - Documentación" class="md-header__button md-logo" aria-label="VolleyScan - Documentación" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            VolleyScan - Documentación
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Autenticación y seguridad
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Búsqueda" placeholder="Búsqueda" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Buscar">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Limpiar" aria-label="Limpiar" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Inicializando búsqueda
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navegación" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../.." title="VolleyScan - Documentación" class="md-nav__button md-logo" aria-label="VolleyScan - Documentación" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    VolleyScan - Documentación
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inicio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Manual Técnico
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Manual Técnico
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introducción al Manual Técnico
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../01-introduccion/proposito/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Propósito
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../01-introduccion/glosario/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Glosario
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02-arquitectura/patron-diseno/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Patrón de diseño
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02-arquitectura/diagrama-componentes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Diagrama de componentes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02-arquitectura/modelo-datos-der/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Modelo de datos (DER)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../03-despliegue-configuracion/requisitos-previos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Requisitos previos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../03-despliegue-configuracion/variables-entorno/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Variables de entorno
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../03-despliegue-configuracion/instalacion-local/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Instalación local
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../03-despliegue-configuracion/despliegue-produccion/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Despliegue en producción
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Autenticación y seguridad
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Autenticación y seguridad
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#mecanismo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Mecanismo
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Mecanismo">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#flujo-de-autenticacion-jwt-y-control-de-sesiones" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Flujo de autenticación JWT y control de sesiones
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#codigos-de-estado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Códigos de estado
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#consideraciones-de-seguridad-y-mejoras-recomendadas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Consideraciones de seguridad y mejoras recomendadas
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#patron-de-permisos-en-vinculos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Patrón de permisos en vinculos
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#analisis-de-permisos-por-modulo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Análisis de permisos por módulo
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../endpoints/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Endpoints
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../05-mantenimiento-operaciones/logs-monitoreo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Logs y monitoreo
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../05-mantenimiento-operaciones/backups-recuperacion/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Backups y recuperación
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../05-mantenimiento-operaciones/trazabilidad/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Trazabilidad
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_16" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_16" id="__nav_2_16_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Decisiones de Arquitectura (ADR)
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_16_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_16">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Decisiones de Arquitectura (ADR)
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../05-mantenimiento-operaciones/adr/0001-base-de-datos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR 0001 - Base de datos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../05-mantenimiento-operaciones/adr/0002-historial-ia-django-mysql/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ADR 0002 - Historial de IA en Django + MySQL
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Manual de Usuario
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Manual de Usuario
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../user-manual/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Introducción al Manual de Usuario
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../user-manual/control-de-cambios/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Control de cambios
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Primeros pasos
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Primeros pasos
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../user-manual/01-primeros-pasos/bienvenida-y-requisitos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bienvenida y requisitos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../user-manual/01-primeros-pasos/inicio-sesion/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Inicio de sesión y registro
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../user-manual/01-primeros-pasos/recuperacion-clave/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Recuperación de contraseña
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Gestión de perfil
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Gestión de perfil
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../user-manual/02-gestion-perfil/datos-personales/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Datos personales y seguridad
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../user-manual/02-gestion-perfil/roles-y-permisos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Roles y permisos
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_5" id="__nav_3_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Guías operativas
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Guías operativas
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../user-manual/03-guias-operativas/analisis-video/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Análisis biomecánico de video
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../user-manual/03-guias-operativas/gestion-jugadores/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Gestión de jugadores, equipos y rutinas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../user-manual/03-guias-operativas/reportes-y-analitica/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reportes y analítica
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../user-manual/04-preguntas-frecuentes/faq/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Preguntas frecuentes (FAQ)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../user-manual/05-resolucion-problemas/alertas-y-errores/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Alertas y resolución de problemas
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Tabla de contenidos">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Tabla de contenidos
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#mecanismo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Mecanismo
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Mecanismo">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#flujo-de-autenticacion-jwt-y-control-de-sesiones" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Flujo de autenticación JWT y control de sesiones
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#codigos-de-estado" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Códigos de estado
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#consideraciones-de-seguridad-y-mejoras-recomendadas" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Consideraciones de seguridad y mejoras recomendadas
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#patron-de-permisos-en-vinculos" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Patrón de permisos en vinculos
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#analisis-de-permisos-por-modulo" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Análisis de permisos por módulo
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="autenticacion-y-seguridad">Autenticación y seguridad<a class="headerlink" href="#autenticacion-y-seguridad" title="Permanent link">&para;</a></h1>
+<h2 id="mecanismo">Mecanismo<a class="headerlink" href="#mecanismo" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Autenticación JWT (<code>PyJWT</code>):</strong> Los endpoints protegidos requieren el token de acceso (<code>access</code>) en la cabecera HTTP <code>Authorization: Bearer &lt;token&gt;</code>.</li>
+<li><strong>Hashing de contraseñas:</strong> Las contraseñas se almacenan en <code>usuarios.password_hash</code> utilizando <code>bcrypt</code> (límite de 72 bytes).</li>
+<li><strong>Control de sesiones por dispositivo:</strong> Cada sesión se vincula en la tabla <code>dispositivos</code> mediante el identificador <code>jti</code> del token (<code>token_sesion</code>), permitiendo listar o cerrar sesiones activas.</li>
+<li><strong>Control de acceso por roles:</strong> El campo <code>usuarios.rol</code> define los permisos (<code>atleta</code>, <code>entrenador</code>, <code>admin</code>).</li>
+<li><strong>Recuperación de contraseña:</strong> Soporta recuperación y restablecimiento de contraseña mediante token firmado enviado por SMTP.</li>
+</ul>
+<div class="admonition note">
+<p class="admonition-title">Nota</p>
+<p><code>POST /api/auth/google</code> existe en el backend pero el inicio de sesión con Google está deshabilitado en la web y en la app móvil.</p>
+</div>
+<h3 id="flujo-de-autenticacion-jwt-y-control-de-sesiones">Flujo de autenticación JWT y control de sesiones<a class="headerlink" href="#flujo-de-autenticacion-jwt-y-control-de-sesiones" title="Permanent link">&para;</a></h3>
+<pre class="mermaid"><code>sequenceDiagram
+    participant C as Cliente (Web / Flutter)
+    participant B as Backend Django (/api/auth)
+    participant DB as MySQL (usuarios, dispositivos)
+
+    C-&gt;&gt;B: POST /api/auth/login (email, password)
+    B-&gt;&gt;DB: Verifica usuario activo y hash bcrypt
+    B-&gt;&gt;DB: Registra sesión activa en dispositivos (jti)
+    B--&gt;&gt;C: 200 OK (access JWT + datos de usuario)
+    Note over C: Persistencia: localStorage con Recordarme o sessionStorage / almacenamiento seguro en móvil
+
+    C-&gt;&gt;B: GET /api/auth/me (Authorization: Bearer JWT)
+    B-&gt;&gt;DB: Valida firma JWT, expiración y sesión en dispositivos
+    B--&gt;&gt;C: 200 OK (perfil y rol vigentes)
+
+    C-&gt;&gt;B: POST /api/usuario/dispositivos/cerrar-otros/
+    B-&gt;&gt;DB: Invalida jti de otras sesiones del usuario
+    B--&gt;&gt;C: 200 OK (solo sesión actual permanece activa)</code></pre>
+<h2 id="codigos-de-estado">Códigos de estado<a class="headerlink" href="#codigos-de-estado" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Código</th>
+<th>Significado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>200</td>
+<td>OK</td>
+</tr>
+<tr>
+<td>201</td>
+<td>Recurso creado (por ejemplo, registro de atleta)</td>
+</tr>
+<tr>
+<td>400</td>
+<td>Solicitud incorrecta o error de validación de campos</td>
+</tr>
+<tr>
+<td>401</td>
+<td>No autenticado (token ausente, inválido o expirado, o credenciales incorrectas)</td>
+</tr>
+<tr>
+<td>403</td>
+<td>Prohibido (cuenta inactiva o rol sin permisos)</td>
+</tr>
+<tr>
+<td>404</td>
+<td>Recurso no encontrado</td>
+</tr>
+<tr>
+<td>409</td>
+<td>Conflicto (por ejemplo, correo electrónico ya registrado)</td>
+</tr>
+<tr>
+<td>413</td>
+<td>Archivo demasiado grande (por ejemplo, foto de perfil superior a 2 MB)</td>
+</tr>
+<tr>
+<td>429</td>
+<td>Demasiadas solicitudes (límite de intentos alcanzado)</td>
+</tr>
+<tr>
+<td>500</td>
+<td>Error interno del servidor</td>
+</tr>
+</tbody>
+</table>
+<h2 id="consideraciones-de-seguridad-y-mejoras-recomendadas">Consideraciones de seguridad y mejoras recomendadas<a class="headerlink" href="#consideraciones-de-seguridad-y-mejoras-recomendadas" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>CORS en Django (<code>Backend_VolleyScan/volleyscan/settings.py:184-202</code>):</strong> <code>CORS_ALLOW_ALL_ORIGINS = DEBUG</code>, por lo que en desarrollo (<code>DJANGO_DEBUG=1</code>) permite todos los orígenes y en producción (<code>DJANGO_DEBUG=0</code>) exige lista explícita mediante <code>CORS_ALLOWED_ORIGINS</code> (su valor por defecto solo incluye <code>localhost</code>/<code>127.0.0.1</code>, por lo que en Render debe incluir <code>https://volley-scan-next.vercel.app</code>, al igual que <code>CSRF_TRUSTED_ORIGINS</code>).</li>
+<li><strong>Almacenamiento de JWT en <code>localStorage</code> (<code>VolleyScan_Next/volleyscan/src/lib/api.js:4,17,22</code>):</strong> El token de acceso (<code>vs_token</code>) se guarda en <code>localStorage</code>, lo que lo expone ante posibles vulnerabilidades XSS; en producción se recomienda evaluar cookies <code>HttpOnly</code>.</li>
+<li><strong>Endpoints con <code>AllowAny</code>:</strong> Los endpoints de login, registro y recuperación/restablecimiento son públicos por diseño. En <code>vinculos/views.py:297</code> existe una vista con <code>permission_classes = [AllowAny]</code> que conviene revisar para confirmar si requiere autenticación.</li>
+<li><strong>JWT opcional en el servicio FastAPI (<code>VolleyScan_Next/backend/api/router.py</code>):</strong> Los endpoints <code>/api/entrenamiento/iniciar</code>, <code>/api/entrenamiento/{sesion_id}/salto</code>, <code>/api/sesiones/finalizar</code> y <code>/ws/analizar/{sesion_id}</code> decodifican el payload del token Bearer mediante <code>extraer_usuario_jwt</code> <strong>sin verificar la firma criptográfica</strong> ni rechazar peticiones sin token (en ausencia de token usan el <code>usuario_id</code> enviado o <code>"atleta"</code>). Por ello, <code>usuario_id</code> es un dato informativo no autenticado y no debe usarse para autorización; si el servicio persiste datos por usuario en el futuro, deberá validar la firma del JWT. La autenticación estricta y la persistencia oficial residen en <code>Backend_VolleyScan</code> (Django).</li>
+<li><strong>CORS en el servicio FastAPI (<code>VolleyScan_Next/main.py:35-41</code> y <code>backend/core/config.py:27-36</code>):</strong> Configura <code>CORSMiddleware</code> con <code>CORS_ORIGINS</code> incluyendo <code>http://localhost:3000</code>, <code>http://127.0.0.1:3000</code> y <code>https://volley-scan-next.vercel.app</code>, además de orígenes adicionales vía la variable de entorno <code>CORS_ORIGINS</code> (con <code>allow_credentials=True</code>, <code>allow_methods=["*"]</code> y <code>allow_headers=["*"]</code>).</li>
+<li><strong>Token en query string del WebSocket (<code>/ws/analizar/{sesion_id}</code>):</strong> El canal WebSocket acepta el JWT mediante el parámetro de consulta <code>?token=&lt;JWT&gt;</code> además de la cabecera <code>Authorization</code>. Enviar tokens en la URL puede dejarlos registrados en logs de acceso, proxies o historial de red.</li>
+</ul>
+<h2 id="patron-de-permisos-en-vinculos">Patrón de permisos en <code>vinculos</code><a class="headerlink" href="#patron-de-permisos-en-vinculos" title="Permanent link">&para;</a></h2>
+<p>En <code>vinculos/views.py</code>, las vistas heredan de clases base con control explícito de sesión y rol:
+- <strong><code>_Base</code>:</strong> Exige <code>permission_classes = [IsAuthenticated]</code>.
+- <strong><code>_Atleta</code> / <code>_Entrenador</code>:</strong> Heredan de <code>_Base</code> y verifican en <code>actor(request)</code> el rol real contra la base de datos (<code>repositorio.rol_de(uid)</code>), lanzando <code>PermissionDenied</code> (<code>403</code>) si no coincide.
+- <strong><code>_Cualquiera</code>:</strong> Hereda de <code>_Base</code> para vistas donde cualquier usuario autenticado puede actuar y la invitación decide el rol.
+- <strong><code>_Propio</code>:</strong> Hereda de <code>_Base</code>; restringe las operaciones únicamente a los avisos del usuario autenticado (<code>usuario_id_de(request)</code>).
+- <strong><code>_Publica</code> y <code>InvitacionEnlaceView</code>:</strong> Público por diseño (<code>authentication_classes = []</code>, <code>permission_classes = [AllowAny]</code>) para previsualizar enlaces de invitación en modo solo lectura. Genera tokens de 256 bits (<code>secrets.token_urlsafe(32)</code>), los almacena como hash SHA-256, devuelve una respuesta mínima con el correo enmascarado (<code>emailPista</code>) y valida el vencimiento (<code>vence_en</code>).</p>
+<h2 id="analisis-de-permisos-por-modulo">Análisis de permisos por módulo<a class="headerlink" href="#analisis-de-permisos-por-modulo" title="Permanent link">&para;</a></h2>
+<div class="admonition note">
+<p class="admonition-title">Nota</p>
+<p><code>ProgresoView</code> (<code>vinculos/views.py:322</code>) no acepta <code>usuario_id</code> por parámetro: cualquier usuario autenticado puede consultarlo, pero únicamente accede a su propio progreso (<code>usuario_id_de(request)</code>).</p>
+</div>
+<table>
+<thead>
+<tr>
+<th>Módulo</th>
+<th><code>permission_classes</code> efectivo</th>
+<th>Verificación de rol</th>
+<th>Vistas que aceptan cualquier token válido sin exigir rol</th>
+<th>Verifica propiedad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>autenticacion</code></td>
+<td><code>AllowAny</code> en <code>RecuperarView</code> y <code>RestablecerView</code></td>
+<td>No aplica (endpoints públicos de recuperación)</td>
+<td>Ninguna (son públicos por diseño)</td>
+<td>No aplica (sin <code>&lt;pk&gt;</code>)</td>
+</tr>
+<tr>
+<td><code>analisis</code></td>
+<td><code>IsAuthenticated</code> (<code>_Base</code>)</td>
+<td>No verifica rol (solo <code>usuario_id_de(request)</code> en <code>usuarios</code>)</td>
+<td><code>SesionesView</code>, <code>SesionDetalleView</code>, <code>EstadisticasView</code> (<code>analisis/views.py:54-99</code>)</td>
+<td>Sí (<code>WHERE id = %s AND usuario_id = %s</code> en <code>analisis/repositorio.py:262,396</code>)</td>
+</tr>
+<tr>
+<td><code>historial</code></td>
+<td><code>IsAuthenticated</code></td>
+<td>No verifica rol (usa <code>request.user.id</code>)</td>
+<td><code>SesionAnalisisView</code> (<code>historial/views.py:80-81</code>)</td>
+<td>Sí (solo <code>POST</code>, asigna <code>request.user.id</code> y valida dueño en <code>cliente_uuid</code>)</td>
+</tr>
+<tr>
+<td><code>panel_usuario</code></td>
+<td><code>EsAtleta</code> en sub-módulos; <code>IsAuthenticated</code> por defecto en <code>dispositivos.py</code> y <code>MeView</code></td>
+<td><code>EsAtleta</code> (<code>panel_usuario/auth.py:3</code>)</td>
+<td><code>DispositivosView</code>, <code>DispositivoDetalleView</code>, <code>CerrarOtrosView</code>, <code>CerrarActualView</code> (intencional para sesiones propias)</td>
+<td>Sí en recursos propios (<code>usuario=request.user</code> / <code>usuario_id</code>); <code>ContenidoDetalleView</code> (<code>panel_usuario/contenido/views.py:35</code>) filtra solo por <code>pk, activo=True</code> (catálogo global)</td>
+</tr>
+<tr>
+<td><code>panel_entrenador</code></td>
+<td><code>EsEntrenador</code> (<code>BaseEntrenador</code>); <code>EsAdministrador</code> (<code>admin_entrenadores.py</code>); <code>IsAuthenticated</code> (<code>MeView</code>); <code>AllowAny</code> (<code>LoginView</code>, <code>RegistroView</code>)</td>
+<td><code>EsEntrenador</code> (<code>panel_entrenador/auth.py:213</code>) y <code>EsAdministrador</code> (<code>admin_entrenadores.py:22</code>)</td>
+<td><code>MeView</code> (<code>panel_entrenador/login.py:61</code>, intencional)</td>
+<td>Sí (<code>BaseEntrenador.get_queryset</code> en <code>panel_entrenador/comun.py:52-53</code> filtra por <code>entrenador_id</code>); <code>AdminEntrenadorDetalleView</code> (<code>admin_entrenadores.py:102</code>) filtra por <code>id</code> bajo permiso <code>EsAdministrador</code></td>
+</tr>
+<tr>
+<td><code>vinculos</code></td>
+<td><code>IsAuthenticated</code> (<code>_Base</code>), <code>AllowAny</code> (<code>_Publica</code>)</td>
+<td><code>self.actor(request)</code> en <code>_Atleta</code> y <code>_Entrenador</code></td>
+<td><code>ProgresoView</code> (<code>vinculos/views.py:322</code>, cualquier usuario autenticado, solo su propio progreso)</td>
+<td>Sí (filtra por <code>entrenador_id</code>, <code>usuario_id</code> o vínculo <code>aceptado</code> en <code>vinculos_entrenador</code>)</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Volver al principio
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.sections", "navigation.top", "search.suggest", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copiado al portapapeles", "clipboard.copy": "Copiar al portapapeles", "search.result.more.one": "1 m\u00e1s en esta p\u00e1gina", "search.result.more.other": "# m\u00e1s en esta p\u00e1gina", "search.result.none": "No se encontraron documentos", "search.result.one": "1 documento encontrado", "search.result.other": "# documentos encontrados", "search.result.placeholder": "Teclee para comenzar b\u00fasqueda", "search.result.term.missing": "Falta", "select.version": "Seleccionar versi\u00f3n"}, "version": null}</script>
+    
+    
+      <script src="../../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
