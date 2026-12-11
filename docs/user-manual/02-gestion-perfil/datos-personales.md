@@ -5,6 +5,7 @@ Desde la sección **Perfil** (disponible en el menú principal tanto en la web c
 ---
 
 ## Editar datos personales
+
 1. Ingresa a **Perfil**.
 2. Actualiza los campos disponibles según tu rol:
    - **Datos básicos:** Nombre, apellido y correo electrónico.
@@ -14,6 +15,7 @@ Desde la sección **Perfil** (disponible en el menú principal tanto en la web c
 ---
 
 ## Foto de perfil
+
 - **Subir o cambiar foto:** En tu perfil, selecciona la opción de cambiar foto y elige una imagen desde tu dispositivo en formato **JPG**, **PNG** o **WEBP** con un peso máximo de **2 MB**.
 - **Eliminar foto:** Si prefieres volver al avatar por defecto, utiliza la opción **Quitar foto** o **Eliminar foto**.
 
@@ -26,6 +28,7 @@ Desde la sección **Perfil** (disponible en el menú principal tanto en la web c
 ---
 
 ## Cambiar contraseña
+
 1. En **Perfil** (o en la pestaña de **Seguridad** dentro de Configuración), selecciona **Cambiar contraseña**.
 2. Ingresa tu **contraseña actual**.
 3. Escribe tu **nueva contraseña** (mínimo **8 caracteres**) y confírmala.
@@ -39,6 +42,7 @@ Desde la sección **Perfil** (disponible en el menú principal tanto en la web c
 ---
 
 ## Sesiones activas y dispositivos
+
 Para proteger tu cuenta si iniciaste sesión en otros equipos o teléfonos:
 
 1. Abre **Configuración** y dirígete a la sección de **Dispositivos / Sesiones activas**.
@@ -48,7 +52,7 @@ Para proteger tu cuenta si iniciaste sesión en otros equipos o teléfonos:
    - **Cerrar todas las demás sesiones** para mantener activa únicamente la sesión que estás usando en ese momento.
 
 !!! warning "Advertencia"
-    Al seleccionar **Cerrar todas las demás sesiones**, se desconectarán inmediatamente los demás equipos o teléfonos donde tu cuenta esté abierta.
+Al seleccionar **Cerrar todas las demás sesiones**, se desconectarán inmediatamente los demás equipos o teléfonos donde tu cuenta esté abierta.
 
 ![Pantalla de Configuración en la pestaña Dispositivos de VolleyScan mostrando los dispositivos conectados y el botón Cerrar sesión en los demás dispositivos](../../screenshots/usuario/dispositivos-conectados.png)
 
@@ -59,12 +63,14 @@ Para proteger tu cuenta si iniciaste sesión en otros equipos o teléfonos:
 ---
 
 ## Preferencias y desactivación de cuenta
-- En **Configuración** también puedes ajustar preferencias como el **tema visual**, **idioma**, **unidades de medida**, notificaciones y visibilidad de tus análisis.
+
+- En **Configuración** también puedes ajustar preferencias como **unidades de medida**, notificaciones y visibilidad de tus análisis.
 
 !!! warning "Advertencia"
-    La acción de **desactivar tu cuenta** desde **Perfil** inhabilita el acceso inmediatamente: tu cuenta quedará inactiva y no podrás volver a iniciar sesión con ella.
+La acción de **desactivar tu cuenta** desde **Perfil** inhabilita el acceso inmediatamente: tu cuenta quedará inactiva y no podrás volver a iniciar sesión con ella.
 
 ### Perfil del entrenador
+
 ![Pantalla de perfil del entrenador en VolleyScan con resumen, edición de perfil, datos profesionales y logros](../../screenshots/entrenador/perfil-entrenador.png)
 
 1. **Resumen y Editar Perfil:** Cabecera con tu información principal y botón para editar los datos de tu cuenta.
