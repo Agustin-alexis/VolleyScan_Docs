@@ -53,4 +53,8 @@ Cuando un atleta completa todos los ejercicios de una rutina, recibirás un avis
 - **Horario:** Programa entrenamientos, partidos, evaluaciones o reuniones para un equipo o deportistas específicos, y registra la **asistencia** (`presente`, `tarde`, `ausente`, `justificado`) con observaciones.
 - **Partidos:** Registra encuentros, gestiona la plantilla convocada y lleva el seguimiento de resultados.
 
-![Panel de entrenador mostrando la lista de deportistas vinculados, gestión de equipos y formulario de asignación de rutinas](../../assets/img/user-manual/gestion-jugadores.png)
+![Panel de Deportistas del entrenador en VolleyScan con contadores, buscador, filtros por posición y ficha del atleta](../../screenshots/entrenador/gestion-jugadores.png)
+
+1. **Contadores y Buscador:** Muestra el total de **Deportistas** vinculados y **Solicitudes** pendientes, junto al campo **Buscar por nombre...**.
+2. **Filtros por Posición:** Botones rápidos para filtrar atletas por **Todas**, **Armador**, **Punta**, **Central**, **Opuesto** o **Líbero**.
+3. **Ficha y Ver Análisis:** Tarjeta del deportista con su posición, nivel, resumen de **Práctica con IA**, botón **Ver análisis** (con contador de sesiones sin revisar) y opción **Retirar**.

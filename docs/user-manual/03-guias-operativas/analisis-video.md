@@ -35,4 +35,8 @@ Para obtener mediciones precisas:
 > [!NOTE]
 > Pulsa siempre **Finalizar sesión** al terminar tus repeticiones para asegurar que los resultados queden guardados en tu **Historial**.
 
-![Vista de análisis biomecánico en tiempo real mostrando el encuadre de cámara, selector de gesto técnico, controles de inicio/fin y resumen en historial](../../assets/img/user-manual/analisis-video.png)
+![Pantalla de Análisis IA en vivo de VolleyScan con detección de postura corporal, telemetría en vivo y controles de cámara](../../screenshots/usuario/analisis-video.png)
+
+1. **Vistas de Análisis:** Barra superior para alternar entre **Inicio**, **Laboratorio 3D**, **Timeline**, **Visor 4 Fases**, **Fatiga**, **Validación Científica** e **Inspector**.
+2. **Telemetría en Vivo:** Indicadores en tiempo real de fluidez (**FPS**), número de cuadro (**Frame**), **Brazo** dominante detectado y estado de conexión.
+3. **Estado y Control de Cámara:** Indicador **Calibrado / Listo (Monitoreando)** junto con los controles **Coach Voz** y **Detener Cámara**.

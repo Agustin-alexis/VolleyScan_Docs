@@ -11,6 +11,12 @@ VolleyScan ofrece vistas de seguimiento y análisis de rendimiento adaptadas tan
 - **Mi nivel:** Visualiza tu nivel deportivo actual, tu avance hacia el siguiente nivel, el historial de cambios de nivel y los comentarios de revisión dejados por tu entrenador.
 - **Historial de análisis:** Revisa todas tus sesiones guardadas por gesto técnico, compara puntuaciones a lo largo del tiempo, consulta los errores más frecuentes y reproduce el **Replay 3D** cuando esté disponible.
 
+![Pantalla de Progreso y Estadísticas del atleta en VolleyScan con filtros por periodo, métricas, gráficas de evolución y recomendaciones](../../screenshots/usuario/progreso-atleta.png)
+
+1. **Filtros y Métricas:** Selector de rango (**7 días**, **30 días**, **Todo**) y tarjetas resumen con **Salto Máximo**, **Precisión Técnica**, **Tiempo Entrenado** y **Gestos Totales**.
+2. **Gráficas de Evolución:** Gráfica de **Evolución de Salto Vertical (cm)** y barras de **Precisión por Gesto** (**Remate**, **Saque**, **Voleo**, **Bloqueo** y **Recepción**).
+3. **Fortalezas y Mejoras:** Panel **Tus Fortalezas y Qué Mejorar** con retroalimentación personalizada y enlace directo **Practicar en Rutinas**.
+
 ---
 
 ## Para el entrenador: estadísticas y reportes exportables
@@ -33,4 +39,8 @@ En la sección **Reportes** (web y móvil) puedes armar informes listos para com
 ### Comparación entre deportistas
 Dentro del módulo de **Reportes**, la pestaña **Comparar** te permite seleccionar varios deportistas vinculados para contrastar lado a lado su evolución técnica, consistencia y cumplimiento de rutinas en el mismo periodo.
 
-![Módulo de reportes y analítica mostrando filtros por periodo, vista previa, comparación de deportistas y botones de exportación en PDF, CSV y JSON](../../assets/img/user-manual/reportes-y-analitica.png)
+![Módulo de Reportes del entrenador en VolleyScan con modo Generar reporte o Comparar, filtros del reporte y resumen de configuración](../../screenshots/entrenador/reportes-y-analitica.png)
+
+1. **Modo y Pasos:** Pestañas **Generar reporte** y **Comparar**, junto a la barra de flujo en tres pasos (**1 Filtros → 2 Vista previa → 3 Exportar**).
+2. **Filtros del Reporte:** Selección de **Tipo de reporte** (**Individual**, **Grupal**, **Por fechas**), **Deportista**, **Rango de fechas (máx. 366 días)** y casillas de **Incluir secciones** (**Rendimiento**, **Asistencia**, **Ejercicios**, **Errores**, **Recomendaciones**).
+3. **Resumen y Vista Previa:** Panel **Resumen de configuración** con los botones **Restablecer** y **Vista previa**.

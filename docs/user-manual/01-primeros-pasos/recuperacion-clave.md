@@ -19,4 +19,7 @@ Una vez confirmado el cambio, vuelve a la pantalla de **Iniciar sesión** e ingr
 > [!NOTE]
 > Por seguridad, el enlace de recuperación tiene una vigencia limitada y solo puede utilizarse una vez. Si venció o aparece como inválido, solicita un nuevo enlace desde **¿Olvidaste tu contraseña?**.
 
-![Flujo de recuperación y restablecimiento de contraseña mostrando el campo de correo y el formulario de nueva contraseña](../../assets/img/user-manual/recuperacion-clave.png)
+![Pantalla de recuperación de contraseña de VolleyScan con campo de Correo Electrónico y botón Enviar Enlace](../../screenshots/usuario/recuperacion-clave.png)
+
+1. **Correo Electrónico:** Escribe el correo asociado a tu cuenta de VolleyScan.
+2. **Botón Enviar Enlace:** Solicita el envío del correo con el enlace de restablecimiento (debajo tienes **¿Recordaste tu contraseña?** para volver al inicio de sesión).

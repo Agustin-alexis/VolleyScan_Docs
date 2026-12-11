@@ -1,44 +1,35 @@
 # Pendientes de documentación (`VolleyScan_Docs`)
 
-## 1. Confirmaciones pendientes en el Manual Técnico (`docs/technical/`)
+Estado general: **Manual Técnico y Manual de Usuario completos** (sin pendientes abiertos).
 
-### Arquitectura y propósito
-- **`docs/technical/01-introduccion/proposito.md`:** Confirmar el repositorio y estado del servicio externo de chat con entrenador virtual (`AI_API_URL` en `volleyscan_flutter`).
-- **`docs/technical/02-arquitectura/patron-diseno.md`:** Confirmar la razón de la elección de Django REST Framework frente a otras alternativas (el proyecto implementa autenticación propia con `PyJWT` y `bcrypt` y modelos con `managed = False` sobre MySQL).
+## 1. Manual Técnico (`docs/technical/`) — Completo
 
-### Despliegue y configuración
-- **`docs/technical/03-despliegue-configuracion/instalacion-local.md`:** Confirmar el despliegue del servicio externo de IA Chat (`AI_API_URL`, puerto `8010`).
-- **`docs/technical/03-despliegue-configuracion/variables-entorno.md`:** Confirmar la URL final de `AI_API_URL` en `volleyscan_flutter`.
-
-### APIs e interfaces
-- **`docs/technical/04-apis-interfaces/endpoints.md`:**
-  - Confirmar si `historial` (`POST /api/analisis/sesiones`) quedará en desuso frente a `analisis` (`POST /api/ia/analisis/sesiones`).
-  - Confirmar el código HTTP exacto devuelto por `DELETE /api/usuario/perfil/` (`204 No Content` o `200 OK`).
-  - Documentar las rutas restantes de `vinculos/urls.py`: `GET /api/ia/vinculos/deportistas/<atleta_id>/progreso` y `GET /api/ia/estadisticas/entrenador`.
-
-### Mantenimiento, operaciones y ADRs
-- **`docs/technical/05-mantenimiento-operaciones/logs-monitoreo.md`:** Revisar el registro de direcciones de correo en `vinculos/correo.py` si se habilita persistencia de logs en disco.
-- **`docs/technical/05-mantenimiento-operaciones/adr/0001-base-de-datos.md`:**
-  - Confirmar fecha exacta de la decisión.
-  - Completar **Alternativas evaluadas** (qué otros motores de base de datos se evaluaron y por qué se descartaron).
-  - Completar **Motivo de la decisión** (por qué se eligió MySQL con `managed = False` y triggers en SQL frente a migraciones de Django).
-- **`docs/technical/05-mantenimiento-operaciones/adr/0002-historial-ia-django-mysql.md`:**
-  - Confirmar fecha exacta de la decisión.
-  - Completar **Alternativas evaluadas** (por qué se descartó persistir directamente en Supabase desde FastAPI `:8001` u otra alternativa).
-  - Completar **Motivo de la decisión** (por qué se centralizó el historial de IA en Django + MySQL y se retiró la dependencia de Supabase).
-  - Confirmar si `historial` (`POST /api/analisis/sesiones`) quedará en desuso frente a `analisis`.
+- [x] **`docs/technical/01-introduccion/proposito.md`:** Documentado `volleyscan-chat-ia` (`chat_bot/VolleyIA/ia-fastapi`, FastAPI + Google Gemini API) como microservicio propio integrado en web y móvil.
+- [x] **`docs/technical/02-arquitectura/diagrama-componentes.md`:** Actualizado con `volleyscan-chat-ia` y `volleyscan-fastapi` desplegados en Render, `volley-scan-next` en Vercel y MySQL 8 en Aiven.
+- [x] **`docs/technical/02-arquitectura/patron-diseno.md`:** Documentada la justificación técnica de Django REST Framework sobre MySQL (`managed = False`) con JWT (`PyJWT` + `bcrypt`).
+- [x] **`docs/technical/03-despliegue-configuracion/instalacion-local.md`:** Agregados estructura del proyecto, pasos locales de `volleyscan-chat-ia` (`:8010`), rutas `C:\volleyscan\`, `CHAT_API_URL` en Flutter y publicación de `VolleyScan_Docs` en GitHub Pages.
+- [x] **`docs/technical/03-despliegue-configuracion/variables-entorno.md`:** Documentadas las variables reales de `volleyscan-chat-ia`, `NEXT_PUBLIC_CHAT_API_URL` en web y `CHAT_API_URL` en Flutter.
+- [x] **`docs/technical/03-despliegue-configuracion/despliegue-produccion.md`:** Documentado el despliegue real en Render, Vercel y Aiven sin Docker.
+- [x] **`docs/technical/04-apis-interfaces/autenticacion-seguridad.md`:** Actualizada la configuración real de CORS en Django y FastAPI, y nota de Google Login deshabilitado.
+- [x] **`docs/technical/04-apis-interfaces/endpoints.md`:** Aclarada la coexistencia de `historial` vs. `analisis`, confirmado `204 No Content` en `DELETE /api/usuario/perfil/` y documentadas `GET /api/ia/vinculos/deportistas/<atleta_id>/progreso` y `GET /api/ia/estadisticas/entrenador`.
+- [x] **`docs/technical/05-mantenimiento-operaciones/logs-monitoreo.md`:** Documentado el comportamiento real de `vinculos/correo.py` (`log.exception` en `enviar_invitacion`).
+- [x] **`docs/technical/05-mantenimiento-operaciones/adr/0001-base-de-datos.md`:** Completadas fecha, alternativas evaluadas y motivo de decisión.
+- [x] **`docs/technical/05-mantenimiento-operaciones/adr/0002-historial-ia-django-mysql.md`:** Completadas fecha, alternativas evaluadas, motivo de decisión y estado de `historial` frente a `analisis`.
 
 ---
 
-## 2. Manual de Usuario (`docs/user-manual/`)
-Páginas pendientes de redactar o completar:
-- `docs/user-manual/control-de-cambios.md`
-- `docs/user-manual/01-primeros-pasos/bienvenida-y-requisitos.md` (navegador compatible)
-- `docs/user-manual/01-primeros-pasos/recuperacion-clave.md`
-- `docs/user-manual/02-gestion-perfil/datos-personales.md`
-- `docs/user-manual/02-gestion-perfil/roles-y-permisos.md`
-- `docs/user-manual/03-guias-operativas/analisis-video.md`
-- `docs/user-manual/03-guias-operativas/gestion-jugadores.md`
-- `docs/user-manual/03-guias-operativas/reportes-y-analitica.md`
-- `docs/user-manual/04-preguntas-frecuentes/faq.md`
-- `docs/user-manual/05-resolucion-problemas/alertas-y-errores.md`
+## 2. Manual de Usuario (`docs/user-manual/`) — Completo
+
+Todas las páginas redactadas e integradas en el `nav` de `mkdocs.yml`:
+
+- [x] `docs/user-manual/control-de-cambios.md`
+- [x] `docs/user-manual/01-primeros-pasos/bienvenida-y-requisitos.md`
+- [x] `docs/user-manual/01-primeros-pasos/inicio-sesion.md`
+- [x] `docs/user-manual/01-primeros-pasos/recuperacion-clave.md`
+- [x] `docs/user-manual/02-gestion-perfil/datos-personales.md`
+- [x] `docs/user-manual/02-gestion-perfil/roles-y-permisos.md`
+- [x] `docs/user-manual/03-guias-operativas/analisis-video.md`
+- [x] `docs/user-manual/03-guias-operativas/gestion-jugadores.md`
+- [x] `docs/user-manual/03-guias-operativas/reportes-y-analitica.md`
+- [x] `docs/user-manual/04-preguntas-frecuentes/faq.md`
+- [x] `docs/user-manual/05-resolucion-problemas/alertas-y-errores.md`

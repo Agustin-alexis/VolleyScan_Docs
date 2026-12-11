@@ -34,4 +34,8 @@ Las cuentas de **entrenador** requieren validación previa del administrador par
 > [!NOTE]
 > Si recibiste un enlace de invitación a un equipo por correo electrónico, ábrelo e inicia sesión (o regístrate como atleta) usando exactamente el mismo correo al que llegó la invitación para aceptarla automáticamente.
 
-![Pantalla de inicio de sesión de VolleyScan con campos de correo electrónico, contraseña y enlaces de registro y recuperación](../../assets/img/user-manual/inicio-sesion.png)
+![Pantalla de inicio de sesión de VolleyScan con credenciales, botón Ingresar Ahora y enlaces de recuperación y registro](../../screenshots/usuario/inicio-sesion.png)
+
+1. **Credenciales (Correo Electrónico y Contraseña):** Ingresa tu correo registrado y tu contraseña (puedes mostrar u ocultar la clave y marcar **Recordarme**).
+2. **Botón Ingresar Ahora:** Valida tus credenciales y te redirige automáticamente a tu panel según tu rol.
+3. **Recuperación y Registro:** Accesos directos a **¿Olvidaste tu contraseña?** para restablecer tu clave y a **¡Regístrate Gratis!** para crear una cuenta nueva de atleta.

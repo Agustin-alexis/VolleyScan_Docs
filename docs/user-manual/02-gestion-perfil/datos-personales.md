@@ -47,4 +47,8 @@ Para proteger tu cuenta si iniciaste sesión en otros equipos o teléfonos:
 > [!WARNING]
 > La acción de **desactivar tu cuenta** desde **Perfil** inhabilita el acceso inmediatamente: tu cuenta quedará inactiva y no podrás volver a iniciar sesión con ella.
 
-![Pantalla de perfil y seguridad con edición de datos personales, foto de perfil, cambio de contraseña y gestión de sesiones activas](../../assets/img/user-manual/datos-personales.png)
+![Pantalla de Perfil de Usuario de VolleyScan con secciones del perfil, formulario de datos personales y panel de foto de perfil](../../screenshots/usuario/datos-personales.png)
+
+1. **Secciones del Perfil:** Menú interno para navegar entre **Información personal**, **Objetivos**, **Preferencias** y **Cuenta y seguridad**.
+2. **Datos y Guardar Cambios:** Formulario para editar **Nombre**, **Apellido**, **Correo electrónico**, **Fecha de nacimiento**, **Nivel**, **Peso**, **Estatura** y **Posición**, con los botones **Cancelar** y **Guardar cambios**.
+3. **Foto de Perfil:** Vista previa de tu imagen actual con los botones **Cambiar foto** y **Quitar foto**.
