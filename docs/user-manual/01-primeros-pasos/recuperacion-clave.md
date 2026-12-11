@@ -16,6 +16,11 @@ Si olvidaste tu contraseña, puedes restablecerla en pocos minutos desde la web 
 
 Una vez confirmado el cambio, vuelve a la pantalla de **Iniciar sesión** e ingresa con tu nueva contraseña.
 
+![Pantalla de restablecimiento de contraseña de VolleyScan con campos de nueva contraseña y botón Guardar Contraseña](../../screenshots/usuario/restablecer-clave.png)
+
+1. **Nueva Contraseña:** Campos para escribir y confirmar tu nueva contraseña (mínimo 8 caracteres).
+2. **Guardar Contraseña:** Botón para confirmar el cambio y habilitar el acceso con tu nueva clave.
+
 !!! note "Nota"
     Por seguridad, el enlace de recuperación tiene una vigencia limitada y solo puede utilizarse una vez. Si venció o aparece como inválido, solicita un nuevo enlace desde **¿Olvidaste tu contraseña?**.
 

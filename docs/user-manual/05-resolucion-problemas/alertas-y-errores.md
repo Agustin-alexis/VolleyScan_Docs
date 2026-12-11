@@ -8,6 +8,11 @@ Guía práctica para resolver los inconvenientes más comunes al usar VolleyScan
 - **En la web:** Verifica en la barra de direcciones del navegador (icono de candado o cámara) que el permiso de cámara esté en **Permitir** para `volley-scan-next.vercel.app`, luego recarga la página. Asegúrate de que ninguna otra aplicación (como videollamadas) esté usando la cámara al mismo tiempo.
 - **En la app Android:** Abre los **Ajustes del teléfono → Aplicaciones → VolleyScan → Permisos → Cámara** y selecciona **Permitir mientras la app está en uso**.
 
+![Alerta de permiso de cámara denegado en navegador web y cómo habilitar permisos desde la barra de direcciones](../../screenshots/usuario/permiso-camara-navegador.png)
+
+1. **Alerta de Permiso Denegado:** Aviso en pantalla indicando que el navegador bloqueó el acceso a la cámara.
+2. **Habilitar Permisos en Navegador:** Menú de permisos junto a la barra de direcciones para cambiar **Cámara** a **Permitir** y recargar la página.
+
 ---
 
 ## Mala detección de postura o repeticiones descartadas

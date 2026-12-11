@@ -10,6 +10,29 @@
 > [!NOTE]
 > `POST /api/auth/google` existe en el backend pero el inicio de sesión con Google está deshabilitado en la web y en la app móvil.
 
+### Flujo de autenticación JWT y control de sesiones
+
+```mermaid
+sequenceDiagram
+    participant C as Cliente (Web / Flutter)
+    participant B as Backend Django (/api/auth)
+    participant DB as MySQL (usuarios, dispositivos)
+
+    C->>B: POST /api/auth/login (email, password)
+    B->>DB: Verifica usuario activo y hash bcrypt
+    B->>DB: Registra sesión activa en dispositivos (jti)
+    B-->>C: 200 OK (access JWT + datos de usuario)
+    Note over C: Persistencia: localStorage con Recordarme o sessionStorage / almacenamiento seguro en móvil
+
+    C->>B: GET /api/auth/me (Authorization: Bearer JWT)
+    B->>DB: Valida firma JWT, expiración y sesión en dispositivos
+    B-->>C: 200 OK (perfil y rol vigentes)
+
+    C->>B: POST /api/usuario/dispositivos/cerrar-otros/
+    B->>DB: Invalida jti de otras sesiones del usuario
+    B-->>C: 200 OK (solo sesión actual permanece activa)
+```
+
 ## Códigos de estado
 | Código | Significado |
 |---|---|

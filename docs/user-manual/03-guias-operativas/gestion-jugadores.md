@@ -22,6 +22,16 @@ En la sección **Equipos**:
 2. Ingresa al equipo para agregar deportistas vinculados o **enviar invitaciones** por correo electrónico o enlace.
 3. Desde el detalle del equipo puedes **reenviar** o cancelar invitaciones pendientes y administrar los integrantes del equipo.
 
+![Pantalla de Equipos del entrenador en VolleyScan con botón Crear Nuevo Equipo y ficha de gestión](../../screenshots/entrenador/equipos-lista.png)
+
+1. **Crear Nuevo Equipo:** Botón para registrar un nuevo equipo indicando nombre, categoría y temporada.
+2. **Ficha y Gestión del Equipo:** Tarjeta del equipo creado con acceso a sus integrantes, invitaciones y configuración.
+
+![Detalle de invitaciones y miembros de un equipo en VolleyScan con controles para enviar invitación y gestionar integrantes](../../screenshots/entrenador/equipos-invitaciones.png)
+
+1. **Enviar Invitación:** Formulario o control para invitar deportistas al equipo por correo electrónico o enlace.
+2. **Miembros del Equipo:** Listado de deportistas y entrenadores activos pertenecientes al equipo.
+
 ---
 
 ## 3. Crear y asignar rutinas
@@ -53,6 +63,12 @@ Cuando un atleta completa todos los ejercicios de una rutina, recibirás un avis
 2. Abre la rutina completada para ver el detalle de los ejercicios cumplidos y su hora de finalización.
 3. Registra tu **revisión**: asigna una **calificación (1 a 5)**, un **comentario visible para el atleta** y, si lo deseas, una **nota privada** solo visible para ti.
 
+![Pantalla de Registro de rutinas del entrenador en VolleyScan con indicadores de seguimiento, filtros y revisión](../../screenshots/entrenador/registro-rutinas.png)
+
+1. **Indicadores de Seguimiento:** Resumen rápido de rutinas completadas, pendientes de revisión y revisadas.
+2. **Filtros de Búsqueda:** Controles para filtrar por estado, deportista, equipo o rango de fechas.
+3. **Revisar y Calificar:** Acceso al detalle de cada rutina cumplida para asignar calificación y retroalimentación.
+
 ---
 
 ## 5. Horario, asistencia y partidos
@@ -62,7 +78,18 @@ Cuando un atleta completa todos los ejercicios de una rutina, recibirás un avis
 
 1. **Datos del Evento:** Campos para definir título, tipo, fecha, horario, ubicación, notas y equipo o deportistas convocados.
 2. **Guardar Evento:** Botón para confirmar y publicar el evento en el calendario del entrenador y los atletas citados.
+
+![Registro de asistencia de un evento en VolleyScan con resumen, marcado rápido y guardado por atleta](../../screenshots/entrenador/asistencia-evento.png)
+
+1. **Resumen y Marcado Rápido:** Contadores de asistencia y acciones rápidas para marcar a todos los convocados.
+2. **Estado por Atleta y Guardar:** Selector individual de estado (**Presente**, **Tarde**, **Ausente**, **Justificado**), observaciones y botón para guardar la asistencia.
+
 - **Partidos:** Registra encuentros, gestiona la plantilla convocada y lleva el seguimiento de resultados.
+
+![Módulo de Partidos del entrenador en VolleyScan con botón Registrar Partido, resumen e historial](../../screenshots/entrenador/partidos-entrenador.png)
+
+1. **Registrar Partido:** Botón para crear un nuevo encuentro con rival, fecha, equipo y plantilla convocada.
+2. **Resumen e Historial:** Indicadores de partidos jugados y listado histórico de resultados registrados.
 
 ![Panel de Deportistas del entrenador en VolleyScan con contadores, buscador, filtros por posición y ficha del atleta](../../screenshots/entrenador/gestion-jugadores.png)
 

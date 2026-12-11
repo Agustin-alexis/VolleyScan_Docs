@@ -21,6 +21,13 @@ Para obtener mediciones precisas:
 4. Pulsa **Iniciar sesión** y ejecuta tus repeticiones de forma natural.
 5. Mientras entrenas, VolleyScan detecta cada repetición y analiza los ángulos articulares y las fases del movimiento.
 
+### Vista en la aplicación móvil Android
+![Pantalla de análisis biomecánico en la aplicación móvil Android de VolleyScan con selector de gesto, métricas en tiempo real y esqueleto IA sobre la cámara](../../screenshots/movil/analisis-movil.png)
+
+1. **Selector de Gesto:** Pestañas superiores para elegir la detección automática (**Auto**) o un gesto específico (**Remate**, **Saque**, **Voleo**).
+2. **Métricas y Control:** Contadores en tiempo real (**Reps**, **FPS**, **Último** porcentaje) y botones para **Detener cámara** o **Finalizar y Guardar**.
+3. **Visor y Esqueleto IA:** Cámara en vivo con validación de encuadre, puntos articulares superpuestos y resultado de la última repetición detectada.
+
 ---
 
 ## 3. Finalizar y consultar resultados

@@ -28,6 +28,12 @@ Para utilizar todas las funciones —incluido el análisis biomecánico en tiemp
 - Teléfono o tableta **Android** con cámara trasera o frontal funcional.
 - Espacio suficiente para instalar la aplicación y almacenar temporalmente recursos de la sesión.
 
+![Aplicación móvil Android de VolleyScan mostrando acceso móvil, registro en app y métricas en vivo](../../screenshots/movil/dashboard-movil.png)
+
+1. **Acceso Móvil:** Pantalla de entrada para iniciar sesión directamente desde tu dispositivo Android.
+2. **Registro en App:** Opción para crear una cuenta nueva o solicitar acceso sin salir de la aplicación.
+3. **Métricas en Vivo:** Vista móvil de tus indicadores de entrenamiento sincronizados en tiempo real.
+
 ### Permisos y conectividad
 - **Conexión a internet estable:** Necesaria para iniciar sesión, guardar sesiones de análisis, sincronizar rutinas, ver estadísticas y consultar el asistente de IA.
 - **Permiso de cámara:** Indispensable para realizar sesiones de análisis biomecánico en tiempo real tanto en la web como en la aplicación móvil.

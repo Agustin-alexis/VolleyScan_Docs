@@ -25,6 +25,11 @@ Desde la sección **Perfil** (disponible en el menú principal tanto en la web c
 3. Escribe tu **nueva contraseña** (mínimo **8 caracteres**) y confírmala.
 4. Guarda los cambios. La nueva contraseña aplicará de inmediato en tu próximo inicio de sesión.
 
+![Sección Cuenta y seguridad de VolleyScan con formulario de cambio de contraseña y Zona de Peligro](../../screenshots/usuario/seguridad-sesiones.png)
+
+1. **Cambiar Contraseña:** Formulario para ingresar tu contraseña actual, definir una nueva y confirmarla.
+2. **Zona de Peligro:** Opciones críticas de seguridad de la cuenta (gestión de acceso y desactivación de cuenta).
+
 ---
 
 ## Sesiones activas y dispositivos
@@ -38,6 +43,12 @@ Para proteger tu cuenta si iniciaste sesión en otros equipos o teléfonos:
 
 !!! warning "Advertencia"
     Al seleccionar **Cerrar todas las demás sesiones**, se desconectarán inmediatamente los demás equipos o teléfonos donde tu cuenta esté abierta.
+
+![Pantalla de Configuración en la pestaña Dispositivos de VolleyScan mostrando los dispositivos conectados y el botón Cerrar sesión en los demás dispositivos](../../screenshots/usuario/dispositivos-conectados.png)
+
+1. **Sección Dispositivos:** Menú lateral de **Configuración** con la pestaña **Dispositivos** seleccionada.
+2. **Sesiones y Dispositivos:** Listado de **Dispositivos conectados** mostrando el equipo actual (**Este dispositivo**) y otras sesiones abiertas con la opción individual **Cerrar sesión**.
+3. **Cerrar Todas las Demás Sesiones:** Botón **Cerrar sesión en los demás dispositivos** para desconectar de inmediato cualquier otro equipo o navegador.
 
 ---
 

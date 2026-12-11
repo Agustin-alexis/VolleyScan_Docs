@@ -18,6 +18,24 @@ Guía de arquitectura desplegada, variables de entorno y procedimiento de base d
 | **Web (Next.js)** | `VolleyScan_Next/volleyscan/` | Vercel | `volley-scan-next` | `https://volley-scan-next.vercel.app` |
 | **Aplicación Móvil (Flutter)** | `volleyscan_flutter/` | Compilación distribuida (Android / iOS / Desktop) | `volleyscan_mobile` | Consume por defecto `volleyscan-backend` y `volleyscan-chat-ia` |
 
+### Flujo CI/CD y topología en la nube
+
+```mermaid
+flowchart LR
+    GH["GitHub (Repositorios VolleyScan)"] -->|Auto-deploy main| Vercel["Vercel (Next.js - volley-scan-next)"]
+    GH -->|Auto-deploy develop| RenderBack["Render (Django REST - volleyscan-backend)"]
+    GH -->|Auto-deploy main| RenderIA["Render (FastAPI IA - volleyscan-fastapi)"]
+    GH -->|Auto-deploy develop| RenderChat["Render (Chat IA - volleyscan-chat-ia)"]
+    GH -->|GitHub Actions deploy-docs.yml| GHPages["GitHub Pages (VolleyScan_Docs)"]
+
+    Vercel -->|HTTPS / JSON + JWT| RenderBack
+    Vercel -->|HTTPS + WebSocket| RenderIA
+    Vercel -->|HTTPS / POST /chat| RenderChat
+    RenderChat -->|Perfil entrenador / JWT| RenderBack
+    RenderChat -->|API Gemini| Gemini["Google Gemini API"]
+    RenderBack -->|TLS / PyMySQL| Aiven[("Aiven MySQL 8")]
+```
+
 ### Configuración real de despliegue por servicio
 
 | Servicio | Plataforma | Repositorio | Rama | Directorio raíz | Runtime / Framework | Comando de build / instalación | Comando de arranque / salida | Auto-deploy |
