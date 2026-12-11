@@ -17,6 +17,12 @@ Desde la sección **Perfil** (disponible en el menú principal tanto en la web c
 - **Subir o cambiar foto:** En tu perfil, selecciona la opción de cambiar foto y elige una imagen desde tu dispositivo en formato **JPG**, **PNG** o **WEBP** con un peso máximo de **2 MB**.
 - **Eliminar foto:** Si prefieres volver al avatar por defecto, utiliza la opción **Quitar foto** o **Eliminar foto**.
 
+![Pantalla de Perfil de Usuario de VolleyScan con secciones del perfil, formulario de datos personales y panel de foto de perfil](../../screenshots/usuario/datos-personales.png)
+
+1. **Secciones del Perfil:** Menú interno para navegar entre **Información personal**, **Objetivos**, **Preferencias** y **Cuenta y seguridad**.
+2. **Datos y Guardar Cambios:** Formulario para editar **Nombre**, **Apellido**, **Correo electrónico**, **Fecha de nacimiento**, **Nivel**, **Peso**, **Estatura** y **Posición**, con los botones **Cancelar** y **Guardar cambios**.
+3. **Foto de Perfil:** Vista previa de tu imagen actual con los botones **Cambiar foto** y **Quitar foto**.
+
 ---
 
 ## Cambiar contraseña
@@ -57,12 +63,6 @@ Para proteger tu cuenta si iniciaste sesión en otros equipos o teléfonos:
 
 !!! warning "Advertencia"
     La acción de **desactivar tu cuenta** desde **Perfil** inhabilita el acceso inmediatamente: tu cuenta quedará inactiva y no podrás volver a iniciar sesión con ella.
-
-![Pantalla de Perfil de Usuario de VolleyScan con secciones del perfil, formulario de datos personales y panel de foto de perfil](../../screenshots/usuario/datos-personales.png)
-
-1. **Secciones del Perfil:** Menú interno para navegar entre **Información personal**, **Objetivos**, **Preferencias** y **Cuenta y seguridad**.
-2. **Datos y Guardar Cambios:** Formulario para editar **Nombre**, **Apellido**, **Correo electrónico**, **Fecha de nacimiento**, **Nivel**, **Peso**, **Estatura** y **Posición**, con los botones **Cancelar** y **Guardar cambios**.
-3. **Foto de Perfil:** Vista previa de tu imagen actual con los botones **Cambiar foto** y **Quitar foto**.
 
 ### Perfil del entrenador
 ![Pantalla de perfil del entrenador en VolleyScan con resumen, edición de perfil, datos profesionales y logros](../../screenshots/entrenador/perfil-entrenador.png)
