@@ -28,3 +28,19 @@ Para que un entrenador pueda ver el progreso de un atleta y asignarle rutinas, a
 
 > [!NOTE]
 > Un entrenador únicamente puede consultar los datos, sesiones y progreso de los deportistas con los que mantiene un vínculo **aceptado**. En cualquier momento el vínculo puede finalizarse desde la sección correspondiente.
+
+![Sección Mi entrenador en VolleyScan mostrando el entrenador vinculado actual y la opción para cambiar de entrenador](../../screenshots/usuario/vincular-entrenador.png)
+
+1. **Entrenador Vinculado:** Tarjeta con la información del entrenador activo con el que compartes tu seguimiento.
+2. **Cambiar de Entrenador:** Control para gestionar tu vínculo actual o solicitar conexión con otro entrenador.
+
+---
+
+## Panel del Administrador (Web)
+El rol **Administrador** centraliza el alta de entrenadores y la revisión de solicitudes recibidas desde la web.
+
+![Panel de Administrador de VolleyScan con métricas globales, solicitudes pendientes y gestión de cuentas de entrenadores](../../screenshots/administrador/panel-administrador.png)
+
+1. **Métricas Globales / Resumen de Cuentas:** Contadores generales del estado de las cuentas y solicitudes en la plataforma.
+2. **Solicitudes Pendientes:** Bandeja para revisar, aprobar o rechazar solicitudes de nuevas cuentas de entrenador.
+3. **Gestión de Cuentas / Entrenadores:** Listado y formulario para crear o administrar cuentas de entrenadores activas.

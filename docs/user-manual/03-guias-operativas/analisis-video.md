@@ -40,3 +40,10 @@ Para obtener mediciones precisas:
 1. **Vistas de Análisis:** Barra superior para alternar entre **Inicio**, **Laboratorio 3D**, **Timeline**, **Visor 4 Fases**, **Fatiga**, **Validación Científica** e **Inspector**.
 2. **Telemetría en Vivo:** Indicadores en tiempo real de fluidez (**FPS**), número de cuadro (**Frame**), **Brazo** dominante detectado y estado de conexión.
 3. **Estado y Control de Cámara:** Indicador **Calibrado / Listo (Monitoreando)** junto con los controles **Coach Voz** y **Detener Cámara**.
+
+### Historial de sesiones y Replay 3D
+![Pantalla de Historial de sesiones en VolleyScan con lista de sesiones recientes, reconstrucción 3D y diagnóstico por fases](../../screenshots/usuario/historial-sesion.png)
+
+1. **Sesiones Recientes:** Listado de tus sesiones guardadas con fecha, técnica evaluada y puntuación obtenida.
+2. **Reconstrucción 3D:** Visor interactivo para reproducir paso a paso la postura capturada en la sesión.
+3. **Diagnóstico y Fases:** Desglose detallado de métricas, fases del gesto y recomendaciones técnicas de mejora.

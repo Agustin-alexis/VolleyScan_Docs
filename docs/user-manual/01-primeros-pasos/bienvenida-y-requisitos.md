@@ -32,3 +32,28 @@ Para utilizar todas las funciones —incluido el análisis biomecánico en tiemp
 - **Conexión a internet estable:** Necesaria para iniciar sesión, guardar sesiones de análisis, sincronizar rutinas, ver estadísticas y consultar el asistente de IA.
 - **Permiso de cámara:** Indispensable para realizar sesiones de análisis biomecánico en tiempo real tanto en la web como en la aplicación móvil.
 - **Permiso de almacenamiento/galería (opcional):** Solo se solicita si deseas subir una foto de perfil o exportar reportes en PDF.
+
+---
+
+## Recorrido visual inicial
+
+### Página de inicio
+![Página de inicio de VolleyScan con barra de navegación principal, registro rápido y acceso a la plataforma](../../screenshots/usuario/landing-inicio.png)
+
+1. **Navegación Principal:** Menú superior para explorar las secciones informativas de VolleyScan.
+2. **Registro Rápido:** Acceso directo para crear una cuenta nueva en pocos pasos.
+3. **Acceso a la Plataforma:** Botón principal para ingresar a la pantalla de inicio de sesión.
+
+### Panel principal del atleta
+![Dashboard del atleta en VolleyScan con resumen de actividad, accesos rápidos y seguimiento semanal](../../screenshots/usuario/dashboard-usuario.png)
+
+1. **Resumen de Actividad:** Tarjetas con tus indicadores recientes de entrenamiento y rendimiento.
+2. **Accesos Rápidos:** Atajos directos a las funciones más usadas del panel de atleta.
+3. **Seguimiento Semanal:** Vista consolidada de tu constancia y evolución durante la semana.
+
+### Panel principal del entrenador
+![Dashboard del entrenador en VolleyScan con indicadores del equipo, rendimiento en partidos y próximos eventos](../../screenshots/entrenador/dashboard-entrenador.png)
+
+1. **Indicadores del Equipo:** Métricas generales de tus deportistas vinculados y actividad del grupo.
+2. **Rendimiento en Partidos:** Resumen estadístico del desempeño reciente en encuentros registrados.
+3. **Próximos Eventos:** Agenda con los entrenamientos, evaluaciones y partidos programados.

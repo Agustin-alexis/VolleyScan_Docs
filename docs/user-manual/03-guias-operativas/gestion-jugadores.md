@@ -38,6 +38,12 @@ En la sección **Rutinas**:
 > [!NOTE]
 > Puedes editar una rutina asignada mientras el atleta aún no haya registrado avance en ella.
 
+![Pantalla de Rutinas del entrenador en VolleyScan con botón Crear Nueva Rutina, plantillas prediseñadas y cumplimiento semanal](../../screenshots/entrenador/asignar-rutinas.png)
+
+1. **Crear Nueva Rutina:** Botón principal para configurar y asignar un nuevo plan de ejercicios a tus deportistas.
+2. **Plantillas Prediseñadas:** Biblioteca de plantillas reutilizables para acelerar la creación de rutinas.
+3. **Cumplimiento Semanal:** Resumen visual del avance de tus atletas en las rutinas asignadas durante la semana.
+
 ---
 
 ## 4. Revisar rutinas completadas
@@ -51,6 +57,11 @@ Cuando un atleta completa todos los ejercicios de una rutina, recibirás un avis
 
 ## 5. Horario, asistencia y partidos
 - **Horario:** Programa entrenamientos, partidos, evaluaciones o reuniones para un equipo o deportistas específicos, y registra la **asistencia** (`presente`, `tarde`, `ausente`, `justificado`) con observaciones.
+
+![Formulario de nuevo evento en el Horario del entrenador de VolleyScan con datos del evento y botón Guardar Evento](../../screenshots/entrenador/nuevo-evento-horario.png)
+
+1. **Datos del Evento:** Campos para definir título, tipo, fecha, horario, ubicación, notas y equipo o deportistas convocados.
+2. **Guardar Evento:** Botón para confirmar y publicar el evento en el calendario del entrenador y los atletas citados.
 - **Partidos:** Registra encuentros, gestiona la plantilla convocada y lleva el seguimiento de resultados.
 
 ![Panel de Deportistas del entrenador en VolleyScan con contadores, buscador, filtros por posición y ficha del atleta](../../screenshots/entrenador/gestion-jugadores.png)

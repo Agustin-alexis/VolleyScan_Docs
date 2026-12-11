@@ -52,3 +52,10 @@ Para proteger tu cuenta si iniciaste sesión en otros equipos o teléfonos:
 1. **Secciones del Perfil:** Menú interno para navegar entre **Información personal**, **Objetivos**, **Preferencias** y **Cuenta y seguridad**.
 2. **Datos y Guardar Cambios:** Formulario para editar **Nombre**, **Apellido**, **Correo electrónico**, **Fecha de nacimiento**, **Nivel**, **Peso**, **Estatura** y **Posición**, con los botones **Cancelar** y **Guardar cambios**.
 3. **Foto de Perfil:** Vista previa de tu imagen actual con los botones **Cambiar foto** y **Quitar foto**.
+
+### Perfil del entrenador
+![Pantalla de perfil del entrenador en VolleyScan con resumen, edición de perfil, datos profesionales y logros](../../screenshots/entrenador/perfil-entrenador.png)
+
+1. **Resumen y Editar Perfil:** Cabecera con tu información principal y botón para editar los datos de tu cuenta.
+2. **Datos Profesionales:** Sección con tu perfil profesional, especialidad y trayectoria como entrenador.
+3. **Logros del Entrenador:** Resumen de hitos y estadísticas destacadas con tus equipos y deportistas.
