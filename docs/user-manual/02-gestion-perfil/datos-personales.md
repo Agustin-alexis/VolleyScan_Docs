@@ -36,16 +36,16 @@ Para proteger tu cuenta si iniciaste sesión en otros equipos o teléfonos:
    - **Cerrar una sesión específica** si no reconoces un dispositivo o ya no lo utilizas.
    - **Cerrar todas las demás sesiones** para mantener activa únicamente la sesión que estás usando en ese momento.
 
-> [!WARNING]
-> Al seleccionar **Cerrar todas las demás sesiones**, se desconectarán inmediatamente los demás equipos o teléfonos donde tu cuenta esté abierta.
+!!! warning "Advertencia"
+    Al seleccionar **Cerrar todas las demás sesiones**, se desconectarán inmediatamente los demás equipos o teléfonos donde tu cuenta esté abierta.
 
 ---
 
 ## Preferencias y desactivación de cuenta
 - En **Configuración** también puedes ajustar preferencias como el **tema visual**, **idioma**, **unidades de medida**, notificaciones y visibilidad de tus análisis.
 
-> [!WARNING]
-> La acción de **desactivar tu cuenta** desde **Perfil** inhabilita el acceso inmediatamente: tu cuenta quedará inactiva y no podrás volver a iniciar sesión con ella.
+!!! warning "Advertencia"
+    La acción de **desactivar tu cuenta** desde **Perfil** inhabilita el acceso inmediatamente: tu cuenta quedará inactiva y no podrás volver a iniciar sesión con ella.
 
 ![Pantalla de Perfil de Usuario de VolleyScan con secciones del perfil, formulario de datos personales y panel de foto de perfil](../../screenshots/usuario/datos-personales.png)
 

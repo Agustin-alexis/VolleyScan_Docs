@@ -26,8 +26,13 @@ Para que un entrenador pueda ver el progreso de un atleta y asignarle rutinas, a
 2. El deportista abre la invitación (o ingresa a sus invitaciones pendientes en la plataforma) y pulsa **Aceptar**.
 3. Al aceptar, queda integrado al equipo y vinculado automáticamente con el entrenador.
 
-> [!NOTE]
-> Un entrenador únicamente puede consultar los datos, sesiones y progreso de los deportistas con los que mantiene un vínculo **aceptado**. En cualquier momento el vínculo puede finalizarse desde la sección correspondiente.
+![Vista de deportistas y solicitudes del entrenador en VolleyScan mostrando contadores, buscador y ficha del atleta vinculado](../../screenshots/entrenador/solicitudes-deportistas.png)
+
+1. **Contadores y Buscador:** Indicador de **Deportistas** vinculados, **Solicitudes** pendientes y barra **Buscar por nombre...**.
+2. **Ficha del Atleta Vinculado:** Tarjeta resumen del deportista aceptado con acceso directo a **Ver análisis**.
+
+!!! note "Nota"
+    Un entrenador únicamente puede consultar los datos, sesiones y progreso de los deportistas con los que mantiene un vínculo **aceptado**. En cualquier momento el vínculo puede finalizarse desde la sección correspondiente.
 
 ![Sección Mi entrenador en VolleyScan mostrando el entrenador vinculado actual y la opción para cambiar de entrenador](../../screenshots/usuario/vincular-entrenador.png)
 

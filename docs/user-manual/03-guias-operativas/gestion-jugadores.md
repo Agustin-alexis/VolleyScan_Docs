@@ -35,8 +35,8 @@ En la sección **Rutinas**:
    - **Lista de ejercicios** con nombre, series y repeticiones.
 4. Guarda la rutina. Los atletas la verán de inmediato en su sección **Rutinas** y recibirán la notificación correspondiente.
 
-> [!NOTE]
-> Puedes editar una rutina asignada mientras el atleta aún no haya registrado avance en ella.
+!!! note "Nota"
+    Puedes editar una rutina asignada mientras el atleta aún no haya registrado avance en ella.
 
 ![Pantalla de Rutinas del entrenador en VolleyScan con botón Crear Nueva Rutina, plantillas prediseñadas y cumplimiento semanal](../../screenshots/entrenador/asignar-rutinas.png)
 

@@ -41,8 +41,8 @@ Las cuentas de **entrenador** requieren validación previa del administrador par
 1. **Datos del Entrenador:** Campos para completar **Nombre**, **Apellido**, **Correo electrónico**, **Club** y **Mensaje** de presentación.
 2. **Enviar Solicitud:** Botón para remitir tu solicitud a revisión del administrador.
 
-> [!NOTE]
-> Si recibiste un enlace de invitación a un equipo por correo electrónico, ábrelo e inicia sesión (o regístrate como atleta) usando exactamente el mismo correo al que llegó la invitación para aceptarla automáticamente.
+!!! note "Nota"
+    Si recibiste un enlace de invitación a un equipo por correo electrónico, ábrelo e inicia sesión (o regístrate como atleta) usando exactamente el mismo correo al que llegó la invitación para aceptarla automáticamente.
 
 ![Pantalla de inicio de sesión de VolleyScan con credenciales, botón Ingresar Ahora y enlaces de recuperación y registro](../../screenshots/usuario/inicio-sesion.png)
 

@@ -16,8 +16,8 @@ Si olvidaste tu contraseña, puedes restablecerla en pocos minutos desde la web 
 
 Una vez confirmado el cambio, vuelve a la pantalla de **Iniciar sesión** e ingresa con tu nueva contraseña.
 
-> [!NOTE]
-> Por seguridad, el enlace de recuperación tiene una vigencia limitada y solo puede utilizarse una vez. Si venció o aparece como inválido, solicita un nuevo enlace desde **¿Olvidaste tu contraseña?**.
+!!! note "Nota"
+    Por seguridad, el enlace de recuperación tiene una vigencia limitada y solo puede utilizarse una vez. Si venció o aparece como inválido, solicita un nuevo enlace desde **¿Olvidaste tu contraseña?**.
 
 ![Pantalla de recuperación de contraseña de VolleyScan con campo de Correo Electrónico y botón Enviar Enlace](../../screenshots/usuario/recuperacion-clave.png)
 

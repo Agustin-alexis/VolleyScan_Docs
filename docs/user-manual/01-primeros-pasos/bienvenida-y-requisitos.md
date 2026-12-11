@@ -21,8 +21,8 @@ Para utilizar todas las funciones —incluido el análisis biomecánico en tiemp
 - **Microsoft Edge**
 - **Mozilla Firefox**
 
-> [!NOTE]
-> El navegador debe permitir el **acceso a la cámara** y tener JavaScript habilitado.
+!!! note "Nota"
+    El navegador debe permitir el **acceso a la cámara** y tener JavaScript habilitado.
 
 ### Dispositivo móvil (app Android)
 - Teléfono o tableta **Android** con cámara trasera o frontal funcional.

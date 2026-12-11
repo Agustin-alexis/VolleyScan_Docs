@@ -32,8 +32,8 @@ Para obtener mediciones precisas:
    - **Replay 3D** (cuando la sesión cuenta con telemetría 3D guardada) para reproducir visualmente tu movimiento paso a paso.
    - **Revisión del entrenador:** Si estás vinculado a un entrenador, podrá revisar tu sesión y dejarla marcada como revisada.
 
-> [!NOTE]
-> Pulsa siempre **Finalizar sesión** al terminar tus repeticiones para asegurar que los resultados queden guardados en tu **Historial**.
+!!! note "Nota"
+    Pulsa siempre **Finalizar sesión** al terminar tus repeticiones para asegurar que los resultados queden guardados en tu **Historial**.
 
 ![Pantalla de Análisis IA en vivo de VolleyScan con detección de postura corporal, telemetría en vivo y controles de cámara](../../screenshots/usuario/analisis-video.png)
 
